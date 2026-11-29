@@ -260,7 +260,6 @@ function lieusoft_seo_key() {
 		'template-products-index.php'   => 'products',
 		'template-solutions-index.php'  => 'solutions',
 		'template-services.php'         => 'services',
-		'template-pricing.php'          => 'pricing',
 		'template-case-studies.php'     => 'case-studies',
 		'template-product-pdf.php'      => 'product-pdf',
 		'template-product-booking.php'  => 'product-booking',
@@ -299,10 +298,6 @@ function lieusoft_seo_entries() {
 			__( 'Website Development, Hosting & WordPress Support - Lieusoft', 'lieusoft' ),
 			__( 'Website development, plugin customization, maintenance, migration, business email and automation, built on WordPress and backed by a team that stays with you.', 'lieusoft' ),
 		),
-		'pricing'          => array(
-			__( 'Pricing: Business Solutions & WordPress Plugins - Lieusoft', 'lieusoft' ),
-			__( 'Clear prices for Lieusoft business solutions (from ৳12,000/year + ৳10,000 setup), WordPress plugins like Flipbook (Pro from $29/year) and custom work.', 'lieusoft' ),
-		),
 		'case-studies'     => array(
 			__( "Case Studies: Websites & Systems We've Built - Lieusoft", 'lieusoft' ),
 			__( "Real projects by Lieusoft: clinic appointment systems, online booking and business websites we've built and support for clients around the world.", 'lieusoft' ),
@@ -329,15 +324,15 @@ function lieusoft_seo_entries() {
 		),
 		'solution-doctor'  => array(
 			__( 'Clinic Website & Doctor Appointment System - Lieusoft', 'lieusoft' ),
-			__( 'A complete clinic website with online appointment booking, doctor management and patient records, set up, hosted and supported by Lieusoft.', 'lieusoft' ),
+			__( 'Clinic website with online appointment booking, doctor schedules and patient records, set up and hosted by Lieusoft. Priced by doctor count, from ৳12,000/yr.', 'lieusoft' ),
 		),
 		'solution-tailor'  => array(
 			__( 'Tailor Shop Website & Order Management System - Lieusoft', 'lieusoft' ),
-			__( 'A complete tailor shop website with order tracking, measurement records and delivery management, set up, hosted and supported by Lieusoft.', 'lieusoft' ),
+			__( 'A complete tailor shop website with order tracking, measurement records and delivery management, set up, hosted and supported. From ৳12,000 a year.', 'lieusoft' ),
 		),
 		'solution-service' => array(
 			__( 'Booking Websites for Salons, Spas & Services - Lieusoft', 'lieusoft' ),
-			__( 'A complete booking website for salons, spas, cleaning, repair and beauty businesses, with online booking and staff management, hosted and supported.', 'lieusoft' ),
+			__( 'Booking website for salons, spas, cleaning, repair and beauty businesses, with online booking and staff management, hosted and supported. From ৳12,000/yr.', 'lieusoft' ),
 		),
 		'privacy-policy'   => array(
 			__( 'Privacy Policy - Lieusoft', 'lieusoft' ),
@@ -436,7 +431,9 @@ add_filter( 'rank_math/frontend/robots', 'lieusoft_seo_noindex_shop_pages' );
 
 /**
  * Structured data for pages: the page itself, its breadcrumb trail and, on
- * plugin pages, the plugin as a SoftwareApplication with its real prices.
+ * plugin pages, the plugin as a SoftwareApplication with its real prices;
+ * on solution pages, the solution as a Service with its yearly plan prices
+ * (BDT, 1-year price; must match each solution page's pricing section).
  */
 function lieusoft_schema_page_nodes( $org ) {
 	$key = lieusoft_seo_key();
@@ -513,8 +510,63 @@ function lieusoft_schema_page_nodes( $org ) {
 			'offers'              => $offers,
 		);
 	}
+
+	$services = array(
+		'solution-doctor'  => array( 'Basic (1–5 doctors)' => '12000', 'Clinic (6–10 doctors)' => '24000', 'Hospital (11–20 doctors)' => '36000' ),
+		'solution-tailor'  => array( '1 Year' => '12000' ),
+		'solution-service' => array( '1 Year' => '12000' ),
+	);
+	if ( isset( $services[ $key ] ) ) {
+		$offers = array();
+		foreach ( $services[ $key ] as $plan => $price ) {
+			$offers[] = array(
+				'@type'              => 'Offer',
+				'name'               => $plan,
+				'price'              => $price,
+				'priceCurrency'      => 'BDT',
+				'priceSpecification' => array(
+					'@type'            => 'UnitPriceSpecification',
+					'price'            => $price,
+					'priceCurrency'    => 'BDT',
+					'billingDuration'  => 'P1Y',
+				),
+				'url'                => $url . '#pricing',
+			);
+		}
+		$nodes[] = array(
+			'@type'       => 'Service',
+			'@id'         => $url . '#service',
+			'name'        => get_the_title( $post ),
+			'description' => lieusoft_seo_entry( 'description' ),
+			'url'         => $url,
+			'serviceType' => __( 'Business website and management system', 'lieusoft' ),
+			'provider'    => array( '@id' => $org['@id'] ),
+			'inLanguage'  => $lang,
+			'offers'      => $offers,
+		);
+	}
 	return $nodes;
 }
+
+/**
+ * Retired pages. /pricing/ was removed on 2026-11-20 — every solution and
+ * plugin page shows its own prices — so its old URL, in every language,
+ * redirects permanently to the solutions overview (home_url() keeps the
+ * /bn/ or /ar/ prefix). Only fires once the page is gone (404), so a page
+ * published again at that address would simply show.
+ */
+function lieusoft_retired_page_redirects() {
+	if ( ! is_404() ) {
+		return;
+	}
+	$retired = array( '/pricing/' => '/solutions/' );
+	$path    = trailingslashit( lieusoft_request_path() );
+	if ( isset( $retired[ $path ] ) ) {
+		wp_safe_redirect( home_url( $retired[ $path ] ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'lieusoft_retired_page_redirects', 1 );
 
 function lieusoft_output_schema() {
 	$graph = lieusoft_schema_graph();
@@ -591,9 +643,17 @@ function lieusoft_serve_llms_txt() {
 	}
 	$lines[] = '';
 
+	$lines[] = '## Prices';
+	$lines[] = '- Doctor Appointment solution, priced by number of doctors: Basic (1–5 doctors) ৳12,000/year, Clinic (6–10) ৳24,000/year, Hospital (11–20) ৳36,000/year, plus a one-time installation of ৳10,000 / ৳15,000 / ৳20,000; over 20 doctors, ৳1,500/year per extra doctor. SMS is billed separately.';
+	$lines[] = '- Tailor Shop Management and Service Booking solutions: ৳12,000/year plus a one-time ৳10,000 installation.';
+	$lines[] = '- Every solution has 1, 2, 3 and 5 year plans; longer plans cost less per year (2 years ≈8% off, 3 years ≈17% off, 5 years 25% off). Hosting, domain, SSL, business email, training and support are included.';
+	$lines[] = '- Flipbook PDF Viewer Pro and Service Booking Pro plugins: $29/year (1 domain), $79 lifetime (1 domain), $99/year (10 domains). The Flipbook free version is on WordPress.org.';
+	$lines[] = '- Doctor Appointment and Tailor Order Management plugins: ৳4,999 one-time (1 website), ৳8,999 extended (unlimited websites).';
+	$lines[] = '- Custom development and services: a fixed quote after a free consultation.';
+	$lines[] = '';
+
 	$lines[] = '## Company';
 	$lines[] = sprintf( '- [Services](%s): Custom web development, WordPress, hosting, domains, email and maintenance.', home_url( '/services/' ) );
-	$lines[] = sprintf( '- [Pricing](%s): Solution plans, plugin licenses and quote-based services.', home_url( '/pricing/' ) );
 	$lines[] = sprintf( '- [Blog](%s): Guides on automation, booking systems and running a small business online.', lieusoft_blog_url() );
 	$lines[] = '';
 

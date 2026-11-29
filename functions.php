@@ -181,9 +181,9 @@ function lieusoft_get_solutions() {
 }
 
 /**
- * Doctor Appointment solution plans, priced by the number of doctors — used
- * by the doctor solution page and the pricing page so the prices stay in
- * sync. Returns template-parts/solution-pricing-tiers.php args without the
+ * Doctor Appointment solution plans, priced by the number of doctors — shown
+ * on the doctor solution page (the old /pricing/ page, retired 2026-11-20,
+ * used it too). Returns template-parts/solution-pricing-tiers.php args without the
  * section title/desc/id/links, which each page sets itself.
  *
  * Basic 1–5 doctors ৳12,000/yr, Clinic 6–10 ৳24,000/yr, Hospital 11–20

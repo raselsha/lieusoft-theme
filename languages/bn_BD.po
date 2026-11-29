@@ -4109,3 +4109,15 @@ msgstr "5 জনের বেশি ডাক্তার হচ্ছে? য�
 
 msgid "Growing past 10 doctors? Move up to the Hospital plan any time."
 msgstr "10 জনের বেশি ডাক্তার হচ্ছে? যেকোনো সময় হাসপাতাল প্ল্যানে চলে যান।"
+
+msgid "Clinic website with online appointment booking, doctor schedules and patient records, set up and hosted by Lieusoft. Priced by doctor count, from ৳12,000/yr."
+msgstr "অনলাইন অ্যাপয়েন্টমেন্ট বুকিং, ডাক্তারের সময়সূচি আর রোগীর রেকর্ডসহ ক্লিনিক ওয়েবসাইট, সেটআপ ও হোস্টিং Lieusoft-এর। দাম ডাক্তারের সংখ্যা অনুযায়ী, বছরে ৳12,000 থেকে।"
+
+msgid "A complete tailor shop website with order tracking, measurement records and delivery management, set up, hosted and supported. From ৳12,000 a year."
+msgstr "অর্ডার ট্র্যাকিং, মাপের রেকর্ড আর ডেলিভারি ম্যানেজমেন্টসহ পূর্ণাঙ্গ টেইলর শপ ওয়েবসাইট — সেটআপ, হোস্টিং আর সাপোর্টসহ। বছরে ৳12,000 থেকে।"
+
+msgid "Booking website for salons, spas, cleaning, repair and beauty businesses, with online booking and staff management, hosted and supported. From ৳12,000/yr."
+msgstr "সেলুন, স্পা, ক্লিনিং, রিপেয়ার ও বিউটি ব্যবসার জন্য বুকিং ওয়েবসাইট — অনলাইন বুকিং আর স্টাফ ম্যানেজমেন্টসহ, হোস্টিং ও সাপোর্টসহ। বছরে ৳12,000 থেকে।"
+
+msgid "Business website and management system"
+msgstr "ব্যবসার ওয়েবসাইট ও ম্যানেজমেন্ট সিস্টেম"

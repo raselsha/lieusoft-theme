@@ -9,7 +9,7 @@
  *
  * Expects $args: id (section anchor, also prefixes the radio ids), title,
  * desc, links[] (label, url), terms[] (key, label, period, tag), tiers[]
- * (name, range, tagline, setup, prices[ term key => array( total, yearly,
+ * (name, range, tagline, setup_was, prices[ term key => array( total, yearly,
  * save ) ], extra, extra_icon, featured, badge), includes[], details[] (title, desc,
  * icon), footnote.
  */
@@ -95,10 +95,7 @@ $lieusoft_pt_id = sanitize_html_class( $a['id'] );
 						<?php endforeach; ?>
 
 						<p class="plan__setup plan__note">
-							<?php
-							/* translators: %s: one-time installation fee, e.g. ৳15,000. */
-							echo esc_html( sprintf( __( '+ %s one-time installation', 'lieusoft' ), '৳' . $tier['setup'] ) );
-							?>
+							<?php echo lieusoft_setup_fee_html( $tier['setup_was'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the helper. ?>
 						</p>
 						<?php if ( ! empty( $tier['extra'] ) ) : ?>
 							<p class="pricing-tiers__extra"><?php echo lieusoft_icon( $tier['extra_icon'] ?? 'users' ); ?><?php echo esc_html( $tier['extra'] ); ?></p>

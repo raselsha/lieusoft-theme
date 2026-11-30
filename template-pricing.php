@@ -51,7 +51,7 @@ foreach ( lieusoft_get_plugins() as $plugin ) {
 		<h1><?php esc_html_e( 'Simple, Honest Pricing', 'lieusoft' ); ?></h1>
 		<p><?php esc_html_e( 'Clear prices for our ready-made business solutions and WordPress plugins, and a fixed quote for any custom work.', 'lieusoft' ); ?></p>
 		<nav class="pricing-jump" aria-label="<?php esc_attr_e( 'Pricing sections', 'lieusoft' ); ?>">
-			<a href="#solutions"><?php echo lieusoft_icon( 'briefcase' ); ?><span><strong><?php esc_html_e( 'Business Solutions', 'lieusoft' ); ?></strong><small><?php esc_html_e( 'From ৳12,000/yr + ৳10,000 setup', 'lieusoft' ); ?></small></span></a>
+			<a href="#solutions"><?php echo lieusoft_icon( 'briefcase' ); ?><span><strong><?php esc_html_e( 'Business Solutions', 'lieusoft' ); ?></strong><small><?php esc_html_e( 'From ৳12,000/yr + ৳5,000 setup', 'lieusoft' ); ?></small></span></a>
 			<a href="#plugins"><?php echo lieusoft_icon( 'puzzle' ); ?><span><strong><?php esc_html_e( 'WordPress Plugins', 'lieusoft' ); ?></strong><small><?php esc_html_e( 'Plugin licenses from $29 / year', 'lieusoft' ); ?></small></span></a>
 			<a href="#services"><?php echo lieusoft_icon( 'code' ); ?><span><strong><?php esc_html_e( 'Services', 'lieusoft' ); ?></strong><small><?php esc_html_e( 'Fixed quote per project', 'lieusoft' ); ?></small></span></a>
 		</nav>
@@ -84,7 +84,7 @@ get_template_part( 'template-parts/solution', 'pricing-plans', array(
 		__( 'Support & updates for the full plan', 'lieusoft' ),
 		__( 'Pay once the system is live', 'lieusoft' ),
 	),
-	'footnote' => __( 'A one-time installation fee of ৳10,000 applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate.', 'lieusoft' ),
+	'footnote' => __( 'A one-time installation fee of ৳5,000 (was ৳10,000) applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate.', 'lieusoft' ),
 ) );
 
 get_template_part( 'template-parts/solution', 'pricing-tiers', array_merge( lieusoft_doctor_plan_args(), array(
@@ -115,7 +115,7 @@ get_template_part( 'template-parts/solution', 'faq', array(
 	'faqs' => array(
 		array( 'q' => __( 'What does a business solution plan include?', 'lieusoft' ), 'a' => __( 'The website, the management system for your business, hosting, domain, SSL, business email, staff training, and support and updates — all for the length of the plan you choose.', 'lieusoft' ) ),
 		array( 'q' => __( 'Is the price the same for every solution?', 'lieusoft' ), 'a' => __( 'Tailor Shop Management and Service Booking use the same 1, 2, 3 and 5 year plans. Doctor Appointment is priced by the number of doctors — Basic (1–5), Clinic (6–10) and Hospital (11–20) — with the same 1, 2, 3 and 5 year options.', 'lieusoft' ) ),
-		array( 'q' => __( 'Is there an installation fee?', 'lieusoft' ), 'a' => __( 'Yes, a one-time fee: ৳10,000 for Tailor Shop Management, Service Booking and the Doctor Appointment Basic plan, ৳15,000 for the Clinic plan and ৳20,000 for the Hospital plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose.', 'lieusoft' ) ),
+		array( 'q' => __( 'Is there an installation fee?', 'lieusoft' ), 'a' => __( 'Yes, a one-time fee of ৳5,000 for every solution and plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose.', 'lieusoft' ) ),
 		array( 'q' => __( 'Are SMS charges included?', 'lieusoft' ), 'a' => __( "No. Booking SMS are paid separately at your SMS provider's rate, so you only pay for the messages you send. We connect your SMS account during setup.", 'lieusoft' ) ),
 		array( 'q' => __( 'When do I pay for a solution?', 'lieusoft' ), 'a' => __( 'After your system is set up and live. You choose the plan during the consultation.', 'lieusoft' ) ),
 		array( 'q' => __( 'What happens when my plan ends?', 'lieusoft' ), 'a' => __( 'You can renew to keep your website, system, hosting and domain running. Renewal is priced separately — we will share the rate before your plan ends.', 'lieusoft' ) ),

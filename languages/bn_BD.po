@@ -2944,14 +2944,14 @@ msgstr "পরের ছবি"
 msgid "+ ৳10,000 one-time installation"
 msgstr "+ ৳10,000 এককালীন ইনস্টলেশন"
 
-msgid "From ৳12,000/yr + ৳10,000 setup"
-msgstr "বছরে ৳12,000 থেকে + ৳10,000 সেটআপ"
+msgid "From ৳12,000/yr + ৳5,000 setup"
+msgstr "বছরে ৳12,000 থেকে + ৳5,000 সেটআপ"
 
-msgid "A one-time installation fee of ৳10,000 applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate."
-msgstr "প্রতিটি প্ল্যানে এককালীন ৳10,000 ইনস্টলেশন ফি। প্রতি বছর ৳12,000 দেওয়ার তুলনায় সাশ্রয় হিসাব করা। প্ল্যান শেষে রিনিউয়ের দাম আলাদা — বর্তমান রেট আমাদের কাছে জেনে নিন।"
+msgid "A one-time installation fee of ৳5,000 (was ৳10,000) applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate."
+msgstr "প্রতিটি প্ল্যানে এককালীন ৳5,000 ইনস্টলেশন ফি (আগে ৳10,000 ছিল)। প্রতি বছর ৳12,000 দেওয়ার তুলনায় সাশ্রয় হিসাব করা। প্ল্যান শেষে রিনিউয়ের দাম আলাদা — বর্তমান রেট আমাদের কাছে জেনে নিন।"
 
-msgid "A one-time installation fee of ৳10,000 applies to every plan. Savings are compared with paying ৳12,000 every year. Not sure which plan fits? Book a free consultation."
-msgstr "প্রতিটি প্ল্যানে এককালীন ৳10,000 ইনস্টলেশন ফি। প্রতি বছর ৳12,000 দেওয়ার তুলনায় সাশ্রয় হিসাব করা। কোন প্ল্যান ঠিক, বুঝতে পারছেন না? ফ্রি কনসালটেশন বুক করুন।"
+msgid "A one-time installation fee of ৳5,000 (was ৳10,000) applies to every plan. Savings are compared with paying ৳12,000 every year. Not sure which plan fits? Book a free consultation."
+msgstr "প্রতিটি প্ল্যানে এককালীন ৳5,000 ইনস্টলেশন ফি (আগে ৳10,000 ছিল)। প্রতি বছর ৳12,000 দেওয়ার তুলনায় সাশ্রয় হিসাব করা। কোন প্ল্যান ঠিক, বুঝতে পারছেন না? ফ্রি কনসালটেশন বুক করুন।"
 
 msgid "Is there an installation fee?"
 msgstr "ইনস্টলেশন ফি আছে কি?"
@@ -4012,8 +4012,8 @@ msgstr "প্রত্যেক ডাক্তার ও স্টাফের
 msgid "One-time installation"
 msgstr "এককালীন ইনস্টলেশন"
 
-msgid "Basic ৳10,000, Clinic ৳15,000, Hospital ৳20,000 — paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff."
-msgstr "বেসিক ৳10,000, ক্লিনিক ৳15,000, হাসপাতাল ৳20,000 — একবারই দিতে হয়। আমরা আপনার ওয়েবসাইট, ডোমেইন, হোস্টিং আর ইমেইল সেটআপ করি, সব ডাক্তার ও তাঁদের সময়সূচি যোগ করি, লগইন তৈরি করি আর আপনার স্টাফদের ট্রেনিং দিই।"
+msgid "Now ৳5,000 for every plan (was ৳10,000 for Basic, ৳15,000 for Clinic and ৳20,000 for Hospital), paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff."
+msgstr "এখন সব প্ল্যানে ৳5,000 (আগে বেসিক ৳10,000, ক্লিনিক ৳15,000 আর হাসপাতাল ৳20,000 ছিল), একবারই দিতে হয়। আমরা আপনার ওয়েবসাইট, ডোমেইন, হোস্টিং আর ইমেইল সেটআপ করি, সব ডাক্তার ও তাঁদের সময়সূচি যোগ করি, লগইন তৈরি করি আর আপনার স্টাফদের ট্রেনিং দিই।"
 
 msgid "More than 20 doctors"
 msgstr "20 জনের বেশি ডাক্তার"
@@ -4063,8 +4063,8 @@ msgstr "চেম্বার, ক্লিনিক ও হাসপাতা�
 msgid "Tailor Shop Management and Service Booking use the same 1, 2, 3 and 5 year plans. Doctor Appointment is priced by the number of doctors — Basic (1–5), Clinic (6–10) and Hospital (11–20) — with the same 1, 2, 3 and 5 year options."
 msgstr "টেইলর শপ ম্যানেজমেন্ট আর সার্ভিস বুকিংয়ে একই 1, 2, 3 ও 5 বছরের প্ল্যান। ডাক্তার অ্যাপয়েন্টমেন্টের দাম ডাক্তারের সংখ্যা অনুযায়ী — বেসিক (1–5), ক্লিনিক (6–10) ও হাসপাতাল (11–20) — সেখানেও 1, 2, 3 ও 5 বছরের অপশন আছে।"
 
-msgid "Yes, a one-time fee: ৳10,000 for Tailor Shop Management, Service Booking and the Doctor Appointment Basic plan, ৳15,000 for the Clinic plan and ৳20,000 for the Hospital plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose."
-msgstr "হ্যাঁ, এককালীন ফি: টেইলর শপ ম্যানেজমেন্ট, সার্ভিস বুকিং আর ডাক্তার অ্যাপয়েন্টমেন্টের বেসিক প্ল্যানে ৳10,000, ক্লিনিক প্ল্যানে ৳15,000 আর হাসপাতাল প্ল্যানে ৳20,000। এতে আপনার ওয়েবসাইট, ম্যানেজমেন্ট সিস্টেম, ডোমেইন, হোস্টিং আর বিজনেস ইমেইল সেটআপ করা হয়। এটা একবারই দিতে হয়, আপনার বেছে নেওয়া প্ল্যানের দামের সাথে।"
+msgid "Yes, a one-time fee of ৳5,000 for every solution and plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose."
+msgstr "হ্যাঁ, সব সলিউশন আর প্ল্যানে এককালীন ৳5,000। এতে আপনার ওয়েবসাইট, ম্যানেজমেন্ট সিস্টেম, ডোমেইন, হোস্টিং আর বিজনেস ইমেইল সেটআপ করা হয়। এটা একবারই দিতে হয়, আপনার বেছে নেওয়া প্ল্যানের দামের সাথে।"
 
 msgid "Are SMS charges included?"
 msgstr "SMS-এর খরচ কি দামের মধ্যে আছে?"
@@ -4084,8 +4084,8 @@ msgstr "হ্যাঁ, প্রত্যেকের নিজস্ব স�
 msgid "Which plan does a hospital need?"
 msgstr "হাসপাতালের জন্য কোন প্ল্যান?"
 
-msgid "A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳20,000 installation."
-msgstr "11 থেকে 20 জন ডাক্তারের হাসপাতালের জন্য হাসপাতাল প্ল্যান: 1 বছরে ৳36,000, 5 বছরের প্ল্যানে বছরে মাত্র ৳27,000, সাথে এককালীন ৳20,000 ইনস্টলেশন।"
+msgid "A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳5,000 installation."
+msgstr "11 থেকে 20 জন ডাক্তারের হাসপাতালের জন্য হাসপাতাল প্ল্যান: 1 বছরে ৳36,000, 5 বছরের প্ল্যানে বছরে মাত্র ৳27,000, সাথে এককালীন ৳5,000 ইনস্টলেশন।"
 
 msgid "Plan length"
 msgstr "প্ল্যানের মেয়াদ"

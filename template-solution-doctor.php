@@ -145,7 +145,7 @@ get_template_part( 'template-parts/solution', 'faq', array(
 		array( 'q' => __( 'Can I use my own domain?', 'lieusoft' ), 'a' => __( 'Yes, you can use a domain you already own or we can register one for you.', 'lieusoft' ) ),
 		array( 'q' => __( 'Can I take online payment?', 'lieusoft' ), 'a' => __( 'Yes, online payments can be enabled through supported payment gateways.', 'lieusoft' ) ),
 		array( 'q' => __( 'Can I add multiple doctors?', 'lieusoft' ), 'a' => __( 'Yes, each with their own schedule and availability. Plans go by the number of doctors: Basic covers 1–5, Clinic 6–10 and Hospital 11–20. With more than 20 doctors, each extra doctor is ৳1,500 a year.', 'lieusoft' ) ),
-		array( 'q' => __( 'Which plan does a hospital need?', 'lieusoft' ), 'a' => __( 'A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳20,000 installation.', 'lieusoft' ) ),
+		array( 'q' => __( 'Which plan does a hospital need?', 'lieusoft' ), 'a' => __( 'A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳5,000 installation.', 'lieusoft' ) ),
 		array( 'q' => __( 'Are SMS charges included?', 'lieusoft' ), 'a' => __( "No. Booking SMS are paid separately at your SMS provider's rate, so you only pay for the messages you send. We connect your SMS account during setup.", 'lieusoft' ) ),
 		array( 'q' => __( 'Do you provide hosting?', 'lieusoft' ), 'a' => __( 'Yes, managed hosting is included in every plan.', 'lieusoft' ) ),
 		array( 'q' => __( 'Do you provide training?', 'lieusoft' ), 'a' => __( 'Yes, every plan includes onboarding training for your staff.', 'lieusoft' ) ),

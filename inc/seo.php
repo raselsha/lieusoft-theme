@@ -644,8 +644,8 @@ function lieusoft_serve_llms_txt() {
 	$lines[] = '';
 
 	$lines[] = '## Prices';
-	$lines[] = '- Doctor Appointment solution, priced by number of doctors: Basic (1–5 doctors) ৳12,000/year, Clinic (6–10) ৳24,000/year, Hospital (11–20) ৳36,000/year, plus a one-time installation of ৳10,000 / ৳15,000 / ৳20,000; over 20 doctors, ৳1,500/year per extra doctor. SMS is billed separately.';
-	$lines[] = '- Tailor Shop Management and Service Booking solutions: ৳12,000/year plus a one-time ৳10,000 installation.';
+	$lines[] = '- Doctor Appointment solution, priced by number of doctors: Basic (1–5 doctors) ৳12,000/year, Clinic (6–10) ৳24,000/year, Hospital (11–20) ৳36,000/year, plus a one-time installation of ৳5,000 for every plan (was ৳10,000 / ৳15,000 / ৳20,000); over 20 doctors, ৳1,500/year per extra doctor. SMS is billed separately.';
+	$lines[] = '- Tailor Shop Management and Service Booking solutions: ৳12,000/year plus a one-time ৳5,000 installation (was ৳10,000).';
 	$lines[] = '- Every solution has 1, 2, 3 and 5 year plans; longer plans cost less per year (2 years ≈8% off, 3 years ≈17% off, 5 years 25% off). Hosting, domain, SSL, business email, training and support are included.';
 	$lines[] = '- Flipbook PDF Viewer Pro and Service Booking Pro plugins: $29/year (1 domain), $79 lifetime (1 domain), $99/year (10 domains). The Flipbook free version is on WordPress.org.';
 	$lines[] = '- Doctor Appointment and Tailor Order Management plugins: ৳4,999 one-time (1 website), ৳8,999 extended (unlimited websites).';

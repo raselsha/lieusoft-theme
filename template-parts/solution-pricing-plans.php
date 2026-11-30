@@ -5,7 +5,8 @@
  * featured, badge), includes[] (one shared list shown under all plans),
  * footnote, links[] (label, url — optional chips under the heading, e.g.
  * which solutions the plans apply to), id (section anchor, default "pricing"),
- * setup (one-time installation line shown on every plan; '' to hide).
+ * setup_was (earlier one-time installation fee, struck through next to the
+ * current one on every plan; 0 hides the line).
  */
 $a = wp_parse_args( $args ?? array(), array(
 	'title'    => __( 'Simple, Honest Pricing', 'lieusoft' ),
@@ -15,7 +16,7 @@ $a = wp_parse_args( $args ?? array(), array(
 	'includes' => array(),
 	'links'    => array(),
 	'id'       => 'pricing',
-	'setup'    => __( '+ ৳10,000 one-time installation', 'lieusoft' ),
+	'setup_was' => 10000,
 ) );
 
 if ( ! $a['plans'] ) {
@@ -45,7 +46,7 @@ if ( ! $a['plans'] ) {
 					<h3 class="plan__name"><?php echo esc_html( $plan['name'] ); ?></h3>
 					<p class="plan__tagline"><?php echo esc_html( $plan['tagline'] ); ?></p>
 					<p class="plan__price"><span class="plan__currency">৳</span><?php echo esc_html( $plan['price'] ); ?><span class="plan__period"><?php echo esc_html( $plan['period'] ); ?></span></p>
-					<?php if ( $a['setup'] ) : ?><p class="plan__setup"><?php echo esc_html( $a['setup'] ); ?></p><?php endif; ?>
+					<?php if ( $a['setup_was'] ) : ?><p class="plan__setup"><?php echo lieusoft_setup_fee_html( $a['setup_was'] ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the helper. ?></p><?php endif; ?>
 					<p class="plan__note"><?php echo esc_html( $plan['note'] ); ?></p>
 					<a class="btn <?php echo ! empty( $plan['featured'] ) ? 'btn--primary' : 'btn--outline'; ?> btn--block plan__cta" href="#book-consultation"><?php esc_html_e( 'Choose Plan', 'lieusoft' ); ?></a>
 					<?php if ( ! empty( $plan['features'] ) ) : ?>

@@ -30,7 +30,7 @@ $a = wp_parse_args( $args ?? array(), array(
 					<div class="solution-card__price">
 						<span class="solution-card__price-label"><?php esc_html_e( 'Starting from', 'lieusoft' ); ?></span>
 						<span class="solution-card__price-value">৳<?php echo esc_html( $solution['price'] ); ?><small><?php esc_html_e( '/ year', 'lieusoft' ); ?></small></span>
-						<span class="solution-card__price-setup"><?php esc_html_e( '+ ৳10,000 one-time installation', 'lieusoft' ); ?></span>
+						<span class="solution-card__price-setup"><?php echo lieusoft_setup_fee_html( 10000 ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- escaped in the helper. ?></span>
 						<span class="solution-card__price-note"><?php esc_html_e( 'Domain + hosting + ready solution', 'lieusoft' ); ?></span>
 					</div>
 				<?php endif; ?>

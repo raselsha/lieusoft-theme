@@ -4864,6 +4864,24 @@ p { margin: 0 0 var(--space-2); }
 	color: var(--color-ink);
 }
 
+/* One-time installation: the earlier fee struck through, then what is saved. */
+.plan__setup del,
+.solution-card__price-setup del {
+	font-weight: 500;
+	color: var(--color-secondary);
+}
+
+.setup-save {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 999px;
+	font-size: 0.72rem;
+	font-weight: 700;
+	color: #0E7A41;
+	background: var(--color-green-light);
+	white-space: nowrap;
+}
+
 .plan__note {
 	font-size: 0.8rem;
 	color: var(--color-secondary);

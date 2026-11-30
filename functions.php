@@ -9,6 +9,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 define( 'LIEUSOFT_VERSION', '1.0.0' );
 
+/** One-time installation fee in taka, the same for every business solution and plan. */
+define( 'LIEUSOFT_SETUP_FEE', 5000 );
+
 require get_template_directory() . '/inc/i18n.php';
 require get_template_directory() . '/inc/i18n-posts.php';
 require get_template_directory() . '/inc/seo.php';
@@ -181,6 +184,23 @@ function lieusoft_get_solutions() {
 }
 
 /**
+ * "+ ৳10,000 ৳5,000 one-time installation" line for a price card: the earlier
+ * fee struck through, then the current one, then how much is saved.
+ *
+ * @param int $was Earlier fee in taka.
+ * @return string HTML (del and span only).
+ */
+function lieusoft_setup_fee_html( $was ) {
+	$fee = '<del>৳' . number_format( $was ) . '</del> ৳' . number_format( LIEUSOFT_SETUP_FEE );
+	/* translators: %s: one-time installation fee, e.g. ৳5,000. */
+	$html = sprintf( esc_html__( '+ %s one-time installation', 'lieusoft' ), $fee );
+	/* translators: %s: discount, e.g. 8%. */
+	$save = sprintf( __( 'Save %s', 'lieusoft' ), round( 100 * ( 1 - LIEUSOFT_SETUP_FEE / $was ) ) . '%' );
+
+	return $html . ' <span class="setup-save">' . esc_html( $save ) . '</span>';
+}
+
+/**
  * Doctor Appointment solution plans, priced by the number of doctors — shown
  * on the doctor solution page (the old /pricing/ page, retired 2026-11-20,
  * used it too). Returns template-parts/solution-pricing-tiers.php args without the
@@ -188,7 +208,8 @@ function lieusoft_get_solutions() {
  *
  * Basic 1–5 doctors ৳12,000/yr, Clinic 6–10 ৳24,000/yr, Hospital 11–20
  * ৳36,000/yr; 2/3/5 year plans cost 11/12, 10/12 and 9/12 of that per year.
- * One-time installation ৳10,000 / ৳15,000 / ৳20,000. Over 20 doctors:
+ * One-time installation ৳5,000 for every plan (LIEUSOFT_SETUP_FEE); 'setup_was'
+ * is the earlier fee, shown struck through. Over 20 doctors:
  * Hospital + ৳1,500 a year per extra doctor.
  */
 function lieusoft_doctor_plan_args() {
@@ -207,7 +228,7 @@ function lieusoft_doctor_plan_args() {
 				'name'    => __( 'Basic', 'lieusoft' ),
 				'range'   => __( '1–5 doctors', 'lieusoft' ),
 				'tagline' => __( 'For private chambers and small clinics', 'lieusoft' ),
-				'setup'   => '10,000',
+				'setup_was' => 10000,
 				'extra'   => __( 'Growing past 5 doctors? Move up to the Clinic plan any time.', 'lieusoft' ),
 				'extra_icon' => 'trending-up',
 				'prices'  => array(
@@ -221,7 +242,7 @@ function lieusoft_doctor_plan_args() {
 				'name'     => __( 'Clinic', 'lieusoft' ),
 				'range'    => __( '6–10 doctors', 'lieusoft' ),
 				'tagline'  => __( 'For clinics and diagnostic centres', 'lieusoft' ),
-				'setup'    => '15,000',
+				'setup_was' => 15000,
 				'extra'    => __( 'Growing past 10 doctors? Move up to the Hospital plan any time.', 'lieusoft' ),
 				'extra_icon' => 'trending-up',
 				'featured' => true,
@@ -236,7 +257,7 @@ function lieusoft_doctor_plan_args() {
 				'name'    => __( 'Hospital', 'lieusoft' ),
 				'range'   => __( '11–20 doctors', 'lieusoft' ),
 				'tagline' => __( 'For hospitals', 'lieusoft' ),
-				'setup'   => '20,000',
+				'setup_was' => 20000,
 				'extra'   => __( 'More than 20 doctors? Add ৳1,500 a year for each extra doctor.', 'lieusoft' ),
 				'prices'  => array(
 					'1' => array( 'total' => '36,000', 'yearly' => '36,000', 'save' => '' ),
@@ -257,7 +278,7 @@ function lieusoft_doctor_plan_args() {
 			__( 'Support & updates for the full plan', 'lieusoft' ),
 		),
 		'details'  => array(
-			array( 'icon' => 'credit-card', 'title' => __( 'One-time installation', 'lieusoft' ), 'desc' => __( 'Basic ৳10,000, Clinic ৳15,000, Hospital ৳20,000 — paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff.', 'lieusoft' ) ),
+			array( 'icon' => 'credit-card', 'title' => __( 'One-time installation', 'lieusoft' ), 'desc' => __( 'Now ৳5,000 for every plan (was ৳10,000 for Basic, ৳15,000 for Clinic and ৳20,000 for Hospital), paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff.', 'lieusoft' ) ),
 			array( 'icon' => 'users', 'title' => __( 'More than 20 doctors', 'lieusoft' ), 'desc' => __( 'Take the Hospital plan and add ৳1,500 a year for each extra doctor.', 'lieusoft' ) ),
 			array( 'icon' => 'chat', 'title' => __( 'SMS charges are separate', 'lieusoft' ), 'desc' => __( "Booking SMS are paid at your SMS provider's rate, so you only pay for the messages you send. We connect your SMS account during setup.", 'lieusoft' ) ),
 			array( 'icon' => 'headset', 'title' => __( 'What support covers', 'lieusoft' ), 'desc' => __( 'Fixes, updates, adding or changing doctors and small changes are included for the full plan. New features such as billing, lab reports or pharmacy are quoted separately.', 'lieusoft' ) ),

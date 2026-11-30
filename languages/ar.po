@@ -2948,14 +2948,14 @@ msgstr "الصورة التالية"
 msgid "+ ৳10,000 one-time installation"
 msgstr "+ ৳10,000 رسوم تثبيت لمرة واحدة"
 
-msgid "From ৳12,000/yr + ৳10,000 setup"
-msgstr "من ৳12,000 سنويًا + ৳10,000 تثبيت"
+msgid "From ৳12,000/yr + ৳5,000 setup"
+msgstr "من ৳12,000 سنويًا + ৳5,000 تثبيت"
 
-msgid "A one-time installation fee of ৳10,000 applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate."
-msgstr "تُضاف رسوم تثبيت لمرة واحدة قدرها ৳10,000 لكل خطة. التوفير محسوب مقارنةً بدفع ৳12,000 كل سنة. التجديد بعد انتهاء خطتك له سعر منفصل — اسألنا عن السعر الحالي."
+msgid "A one-time installation fee of ৳5,000 (was ৳10,000) applies to every plan. Savings are compared with paying ৳12,000 every year. Renewal after your plan ends is priced separately — ask us for the current rate."
+msgstr "تُضاف رسوم تثبيت لمرة واحدة قدرها ৳5,000 (كانت ৳10,000) لكل خطة. التوفير محسوب مقارنةً بدفع ৳12,000 كل سنة. التجديد بعد انتهاء خطتك له سعر منفصل — اسألنا عن السعر الحالي."
 
-msgid "A one-time installation fee of ৳10,000 applies to every plan. Savings are compared with paying ৳12,000 every year. Not sure which plan fits? Book a free consultation."
-msgstr "تُضاف رسوم تثبيت لمرة واحدة قدرها ৳10,000 لكل خطة. التوفير محسوب مقارنةً بدفع ৳12,000 كل سنة. لست متأكدًا أي خطة تناسبك؟ احجز استشارة مجانية."
+msgid "A one-time installation fee of ৳5,000 (was ৳10,000) applies to every plan. Savings are compared with paying ৳12,000 every year. Not sure which plan fits? Book a free consultation."
+msgstr "تُضاف رسوم تثبيت لمرة واحدة قدرها ৳5,000 (كانت ৳10,000) لكل خطة. التوفير محسوب مقارنةً بدفع ৳12,000 كل سنة. لست متأكدًا أي خطة تناسبك؟ احجز استشارة مجانية."
 
 msgid "Is there an installation fee?"
 msgstr "هل توجد رسوم تثبيت؟"
@@ -4020,8 +4020,8 @@ msgstr "حساب دخول لكل طبيب وموظف"
 msgid "One-time installation"
 msgstr "رسوم تثبيت لمرة واحدة"
 
-msgid "Basic ৳10,000, Clinic ৳15,000, Hospital ৳20,000 — paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff."
-msgstr "الأساسية ৳10,000، العيادة ৳15,000، المستشفى ৳20,000 — تُدفع مرة واحدة. نُجهّز موقعك ونطاقك واستضافتك وبريدك الإلكتروني، ونضيف جميع أطبائك ومواعيدهم، وننشئ حسابات الدخول وندرّب فريقك."
+msgid "Now ৳5,000 for every plan (was ৳10,000 for Basic, ৳15,000 for Clinic and ৳20,000 for Hospital), paid once. We set up your website, domain, hosting and email, add all your doctors and schedules, create the logins and train your staff."
+msgstr "الآن ৳5,000 لكل الخطط (كانت ৳10,000 للأساسية و৳15,000 للعيادة و৳20,000 للمستشفى)، تُدفع مرة واحدة. نُجهّز موقعك ونطاقك واستضافتك وبريدك الإلكتروني، ونضيف جميع أطبائك ومواعيدهم، وننشئ حسابات الدخول وندرّب فريقك."
 
 msgid "More than 20 doctors"
 msgstr "أكثر من 20 طبيبًا"
@@ -4071,8 +4071,8 @@ msgstr "للعيادات الخاصة والعيادات والمستشفيات�
 msgid "Tailor Shop Management and Service Booking use the same 1, 2, 3 and 5 year plans. Doctor Appointment is priced by the number of doctors — Basic (1–5), Clinic (6–10) and Hospital (11–20) — with the same 1, 2, 3 and 5 year options."
 msgstr "تستخدم إدارة محلات الخياطة وحجز الخدمات خطط 1 و2 و3 و5 سنوات نفسها. أما مواعيد الأطباء فتُسعَّر حسب عدد الأطباء — الأساسية (من 1 إلى 5)، والعيادة (من 6 إلى 10)، والمستشفى (من 11 إلى 20) — مع خيارات 1 و2 و3 و5 سنوات نفسها."
 
-msgid "Yes, a one-time fee: ৳10,000 for Tailor Shop Management, Service Booking and the Doctor Appointment Basic plan, ৳15,000 for the Clinic plan and ৳20,000 for the Hospital plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose."
-msgstr "نعم، رسوم لمرة واحدة: ৳10,000 لإدارة محلات الخياطة وحجز الخدمات والخطة الأساسية لمواعيد الأطباء، و৳15,000 لخطة العيادة، و৳20,000 لخطة المستشفى. وتشمل إعداد موقعك ونظام الإدارة والنطاق والاستضافة والبريد الإلكتروني للأعمال. تدفعها مرة واحدة إضافةً إلى سعر الخطة التي تختارها."
+msgid "Yes, a one-time fee of ৳5,000 for every solution and plan. It covers setting up your website, management system, domain, hosting and business email. You pay it once, on top of the plan you choose."
+msgstr "نعم، رسوم لمرة واحدة قدرها ৳5,000 لجميع الحلول والخطط. وتشمل إعداد موقعك ونظام الإدارة والنطاق والاستضافة والبريد الإلكتروني للأعمال. تدفعها مرة واحدة إضافةً إلى سعر الخطة التي تختارها."
 
 msgid "Are SMS charges included?"
 msgstr "هل رسوم الرسائل النصية مشمولة؟"
@@ -4092,8 +4092,8 @@ msgstr "نعم، ولكل طبيب جدوله ومواعيده المتاحة. �
 msgid "Which plan does a hospital need?"
 msgstr "ما الخطة المناسبة للمستشفى؟"
 
-msgid "A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳20,000 installation."
-msgstr "المستشفى الذي يضم من 11 إلى 20 طبيبًا يختار خطة المستشفى: ৳36,000 لسنة واحدة، وتنخفض إلى ৳27,000 سنويًا في خطة الخمس سنوات، إضافةً إلى رسوم تثبيت لمرة واحدة قدرها ৳20,000."
+msgid "A hospital with 11 to 20 doctors takes the Hospital plan: ৳36,000 for 1 year, down to ৳27,000 a year on the 5 year plan, plus a one-time ৳5,000 installation."
+msgstr "المستشفى الذي يضم من 11 إلى 20 طبيبًا يختار خطة المستشفى: ৳36,000 لسنة واحدة، وتنخفض إلى ৳27,000 سنويًا في خطة الخمس سنوات، إضافةً إلى رسوم تثبيت لمرة واحدة قدرها ৳5,000."
 
 msgid "Plan length"
 msgstr "مدة الخطة"

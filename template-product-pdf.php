@@ -80,7 +80,7 @@ $fbp_plans = array(
 			<p class="fbp-hero__lead"><?php esc_html_e( 'Flipbook PDF Viewer & Embedder Pro adds a premium reading experience to the free plugin: on-brand toolbar skins, protected PDF links and full control over downloads.', 'lieusoft' ); ?></p>
 			<div class="fbp-hero__actions">
 				<a class="btn btn--primary" href="#pricing"><?php esc_html_e( 'See pricing', 'lieusoft' ); ?></a>
-				<a class="btn btn--outline" href="https://flipbook.lieusoft.com/demo/" target="_blank" rel="noopener"><?php esc_html_e( 'Try the live demo', 'lieusoft' ); ?></a>
+				<a class="btn btn--outline" href="https://flipbook.lieusoft.com/demo/flipbook/" target="_blank" rel="noopener"><?php esc_html_e( 'Try the live demo', 'lieusoft' ); ?></a>
 			</div>
 			<ul class="fbp-hero__checks">
 				<li><?php echo $fbp_check; ?><?php esc_html_e( 'Works with any theme', 'lieusoft' ); ?></li>

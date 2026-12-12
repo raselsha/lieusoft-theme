@@ -325,7 +325,7 @@ function lieusoft_get_plugins() {
 			'icon'     => 'icon-open-book.png',
 			'accent'   => 'blue',
 			'url'      => home_url( '/pdf-embed-viewer/' ),
-			'demo_url' => 'https://flipbook.lieusoft.com/demo/',
+			'demo_url' => 'https://flipbook.lieusoft.com/demo/flipbook/',
 		),
 	);
 }

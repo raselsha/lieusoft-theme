@@ -4121,3 +4121,7 @@ msgstr "সেলুন, স্পা, ক্লিনিং, রিপেয়
 
 msgid "Business website and management system"
 msgstr "ব্যবসার ওয়েবসাইট ও ম্যানেজমেন্ট সিস্টেম"
+
+#, php-format
+msgid "Updated %s"
+msgstr "হালনাগাদ: %s"

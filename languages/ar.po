@@ -4129,3 +4129,7 @@ msgstr "موقع حجز للصالونات والمنتجعات وخدمات ا�
 
 msgid "Business website and management system"
 msgstr "موقع أعمال ونظام إدارة"
+
+#, php-format
+msgid "Updated %s"
+msgstr "آخر تحديث: %s"

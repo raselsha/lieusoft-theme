@@ -42,7 +42,23 @@ while ( have_posts() ) :
 						<span class="article__author"><?php the_author(); ?></span>
 						<span aria-hidden="true">&middot;</span>
 					<?php endif; ?>
-					<time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date() ); ?></time>
+					<?php
+					// A post we have really revised carries _lieusoft_updated (Y-m-d);
+					// show that date instead of the publish date. Plain edits don't
+					// count, so the label never claims an update that didn't happen.
+					$lieusoft_updated = (string) get_post_meta( get_the_ID(), '_lieusoft_updated', true );
+					$lieusoft_updated = preg_match( '/^\d{4}-\d{2}-\d{2}$/', $lieusoft_updated ) && $lieusoft_updated > get_the_date( 'Y-m-d' ) ? $lieusoft_updated : '';
+					?>
+					<?php if ( $lieusoft_updated ) : ?>
+						<time datetime="<?php echo esc_attr( $lieusoft_updated ); ?>">
+							<?php
+							/* translators: %s: date the post was last revised. */
+							echo esc_html( sprintf( __( 'Updated %s', 'lieusoft' ), date_i18n( get_option( 'date_format' ), strtotime( $lieusoft_updated . ' 12:00:00' ) ) ) );
+							?>
+						</time>
+					<?php else : ?>
+						<time datetime="<?php echo esc_attr( get_the_date( 'c' ) ); ?>"><?php echo esc_html( get_the_date() ); ?></time>
+					<?php endif; ?>
 					<span aria-hidden="true">&middot;</span>
 					<span><?php echo esc_html( sprintf( _n( '%d min read', '%d min read', lieusoft_reading_time(), 'lieusoft' ), lieusoft_reading_time() ) ); ?></span>
 				</div>

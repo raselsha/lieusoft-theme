@@ -4970,3 +4970,8 @@ msgstr ""
 
 msgid "Business website and management system"
 msgstr ""
+
+#. translators: %s: date the post was last revised.
+#, php-format
+msgid "Updated %s"
+msgstr ""

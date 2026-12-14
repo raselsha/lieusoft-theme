@@ -4167,8 +4167,6 @@ msgstr "لمحلات الخياطة"
 msgid "For anyone publishing PDFs"
 msgstr "لكل من ينشر ملفات PDF"
 
-msgid "Free version"
-msgstr "نسخة مجانية"
 
 msgid "Full online booking flow"
 msgstr "مسار حجز كامل عبر الإنترنت"
@@ -4209,8 +4207,6 @@ msgstr "/ سنة · مدى الحياة $79"
 msgid "one-time payment"
 msgstr "دفعة واحدة"
 
-msgid "Pro from $29 / year"
-msgstr "Pro ابتداءً من $29 / سنة"
 
 msgid "Two ways to get started"
 msgstr "طريقتان للبدء"

@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T03:15:38+00:00\n"
+"POT-Creation-Date: 2026-12-14T03:46:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lieusoft\n"
@@ -913,7 +913,7 @@ msgstr ""
 #: template-product-doctor.php:11
 #: template-product-pdf.php:11
 #: template-product-tailor.php:11
-#: template-products-index.php:57
+#: template-products-index.php:56
 #: template-services.php:11
 #: template-solution-doctor.php:16
 #: template-solution-service.php:14
@@ -929,7 +929,7 @@ msgstr ""
 #: template-product-doctor.php:13
 #: template-product-pdf.php:13
 #: template-product-tailor.php:13
-#: template-products-index.php:59
+#: template-products-index.php:58
 msgid "Products"
 msgstr ""
 
@@ -1203,7 +1203,7 @@ msgstr ""
 #: template-product-doctor.php:9
 #: template-product-pdf.php:9
 #: template-product-tailor.php:9
-#: template-products-index.php:55
+#: template-products-index.php:54
 #: template-services.php:9
 #: template-solution-doctor.php:14
 #: template-solution-service.php:12
@@ -2465,13 +2465,13 @@ msgstr ""
 #: template-parts/solution-hero-service.php:25
 #: template-parts/solution-hero-tailor.php:25
 #: template-parts/solution-hero.php:25
-#: template-products-index.php:111
+#: template-products-index.php:110
 msgid "Live Demo"
 msgstr ""
 
 #: template-parts/plugins-grid.php:26
 #: template-parts/pricing-plugin-licenses.php:31
-#: template-products-index.php:112
+#: template-products-index.php:111
 msgid "Details"
 msgstr ""
 
@@ -2541,7 +2541,7 @@ msgstr ""
 #: template-parts/pricing-plugin-licenses.php:15
 #: template-parts/pricing-plugins.php:14
 #: template-pricing.php:55
-#: template-products-index.php:65
+#: template-products-index.php:64
 msgid "WordPress Plugins"
 msgstr ""
 
@@ -3968,7 +3968,6 @@ msgstr ""
 #: template-pricing.php:21
 #: template-product-pdf.php:68
 #: template-product-pdf.php:154
-#: template-products-index.php:48
 msgid "Free"
 msgstr ""
 
@@ -3985,7 +3984,7 @@ msgstr ""
 #: template-pricing.php:21
 #: template-product-pdf.php:47
 #: template-product-pdf.php:68
-#: template-products-index.php:46
+#: template-products-index.php:45
 msgid "Unlimited PDFs"
 msgstr ""
 
@@ -4383,7 +4382,7 @@ msgstr ""
 
 #: template-product-booking.php:66
 #: template-product-pdf.php:83
-#: template-products-index.php:131
+#: template-products-index.php:130
 msgid "Try the live demo"
 msgstr ""
 
@@ -4789,12 +4788,12 @@ msgid "All 4 archive layouts"
 msgstr ""
 
 #: template-product-pdf.php:68
-#: template-products-index.php:46
+#: template-products-index.php:45
 msgid "Elementor widgets"
 msgstr ""
 
 #: template-product-pdf.php:68
-#: template-products-index.php:46
+#: template-products-index.php:45
 msgid "Read & download counters"
 msgstr ""
 
@@ -4867,6 +4866,7 @@ msgid "Feature"
 msgstr ""
 
 #: template-product-pdf.php:155
+#: template-products-index.php:87
 msgid "Pro"
 msgstr ""
 
@@ -5051,6 +5051,7 @@ msgid "Built on WooCommerce"
 msgstr ""
 
 #: template-products-index.php:21
+#: template-products-index.php:48
 msgid "/ year · Lifetime $79"
 msgstr ""
 
@@ -5100,160 +5101,152 @@ msgid "For anyone publishing PDFs"
 msgstr ""
 
 #: template-products-index.php:45
-msgid "Free version"
-msgstr ""
-
-#: template-products-index.php:46
 msgid "3D flipbook reader"
 msgstr ""
 
-#: template-products-index.php:49
-msgid "Pro from $29 / year"
-msgstr ""
-
-#: template-products-index.php:66
+#: template-products-index.php:65
 msgid "Plugins that run real businesses on WordPress"
 msgstr ""
 
-#: template-products-index.php:67
+#: template-products-index.php:66
 msgid "Booking, clinic appointments, tailor orders and 3D flipbooks — built and supported by the Lieusoft team. Install them yourself, or let us set them up for you."
 msgstr ""
 
-#: template-products-index.php:69
+#: template-products-index.php:68
 msgid "Browse the plugins"
 msgstr ""
 
-#: template-products-index.php:70
+#: template-products-index.php:69
 msgid "Get it set up for you"
 msgstr ""
 
-#: template-products-index.php:73
+#: template-products-index.php:72
 msgid "Live demo for every plugin"
 msgstr ""
 
-#: template-products-index.php:74
+#: template-products-index.php:73
 msgid "Updates & support included"
 msgstr ""
 
-#: template-products-index.php:75
+#: template-products-index.php:74
 msgid "Works with any well-coded theme"
 msgstr ""
 
 #. translators: %s: starting price, e.g. $29
-#: template-products-index.php:106
+#: template-products-index.php:105
 #, php-format
 msgid "From %s"
 msgstr ""
 
-#: template-products-index.php:123
+#: template-products-index.php:122
 msgid "Two ways to get started"
 msgstr ""
 
-#: template-products-index.php:124
+#: template-products-index.php:123
 msgid "Every plugin works the same way. Pick the path that suits you."
 msgstr ""
 
-#: template-products-index.php:128
+#: template-products-index.php:127
 msgid "Do it yourself"
 msgstr ""
 
-#: template-products-index.php:129
+#: template-products-index.php:128
 msgid "Install it on your own site"
 msgstr ""
 
-#: template-products-index.php:131
+#: template-products-index.php:130
 msgid "Test every feature before you pay."
 msgstr ""
 
-#: template-products-index.php:132
+#: template-products-index.php:131
 msgid "Buy a license"
 msgstr ""
 
-#: template-products-index.php:132
+#: template-products-index.php:131
 msgid "Pick the license that fits your sites."
 msgstr ""
 
-#: template-products-index.php:133
+#: template-products-index.php:132
 msgid "Install and activate"
 msgstr ""
 
-#: template-products-index.php:133
+#: template-products-index.php:132
 msgid "Upload the plugin to WordPress and activate your license."
 msgstr ""
 
-#: template-products-index.php:137
+#: template-products-index.php:136
 msgid "Done for you"
 msgstr ""
 
-#: template-products-index.php:138
+#: template-products-index.php:137
 msgid "We set it up for you"
 msgstr ""
 
-#: template-products-index.php:140
+#: template-products-index.php:139
 msgid "Install and configure on your site"
 msgstr ""
 
-#: template-products-index.php:141
+#: template-products-index.php:140
 msgid "Style it to match your brand"
 msgstr ""
 
-#: template-products-index.php:142
+#: template-products-index.php:141
 msgid "Custom features built on request"
 msgstr ""
 
-#: template-products-index.php:144
+#: template-products-index.php:143
 msgid "Ask for setup"
 msgstr ""
 
-#: template-products-index.php:155
+#: template-products-index.php:154
 msgid "Can I try a plugin before buying?"
 msgstr ""
 
-#: template-products-index.php:155
+#: template-products-index.php:154
 msgid "Yes, each plugin has a live demo you can test before you purchase a license."
 msgstr ""
 
-#: template-products-index.php:156
+#: template-products-index.php:155
 msgid "Will the plugins work with my theme?"
 msgstr ""
 
-#: template-products-index.php:156
+#: template-products-index.php:155
 msgid "Yes, they are built to work with any properly coded WordPress theme."
 msgstr ""
 
-#: template-products-index.php:157
+#: template-products-index.php:156
 msgid "Do licenses include updates and support?"
 msgstr ""
 
-#: template-products-index.php:157
+#: template-products-index.php:156
 msgid "Yes, every license includes updates and support for the covered period."
 msgstr ""
 
-#: template-products-index.php:158
+#: template-products-index.php:157
 msgid "Can you install and set it up for me?"
 msgstr ""
 
-#: template-products-index.php:158
+#: template-products-index.php:157
 msgid "Yes, we can install, configure and style the plugin on your site for you."
 msgstr ""
 
-#: template-products-index.php:159
+#: template-products-index.php:158
 msgid "Can you customize a plugin for my business?"
 msgstr ""
 
-#: template-products-index.php:159
+#: template-products-index.php:158
 msgid "Yes, tell us what you need and we will build it on top of the plugin or create a custom one."
 msgstr ""
 
-#: template-products-index.php:165
+#: template-products-index.php:164
 msgid "Need a Custom Plugin?"
 msgstr ""
 
-#: template-products-index.php:166
+#: template-products-index.php:165
 msgid "If none of these fit your workflow, we'll build one that does."
 msgstr ""
 
-#: template-products-index.php:168
+#: template-products-index.php:167
 #: template-solutions-index.php:49
 msgid "Talk to Us"
 msgstr ""

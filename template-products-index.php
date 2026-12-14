@@ -26,7 +26,7 @@ $lieusoft_cards = array(
 		'tag'      => __( 'For clinics & hospitals', 'lieusoft' ),
 		'features' => array( __( 'Online booking', 'lieusoft' ), __( 'Doctors & schedules', 'lieusoft' ), __( 'Patient management', 'lieusoft' ), __( 'Notifications', 'lieusoft' ) ),
 		'from'     => true,
-		'price'    => '৳4,999',
+		'price'    => '$59',
 		'note'     => __( 'one-time payment', 'lieusoft' ),
 	),
 	array(
@@ -35,18 +35,17 @@ $lieusoft_cards = array(
 		'tag'      => __( 'For tailor shops', 'lieusoft' ),
 		'features' => array( __( 'Orders & deliveries', 'lieusoft' ), __( 'Customer measurements', 'lieusoft' ), __( 'Items & fabrics', 'lieusoft' ), __( 'Payments & reports', 'lieusoft' ) ),
 		'from'     => true,
-		'price'    => '৳4,999',
+		'price'    => '$59',
 		'note'     => __( 'one-time payment', 'lieusoft' ),
 	),
 	array(
 		'icon'     => 'book-open',
 		'tone'     => 'blue',
 		'tag'      => __( 'For anyone publishing PDFs', 'lieusoft' ),
-		'badge'    => __( 'Free version', 'lieusoft' ),
 		'features' => array( __( '3D flipbook reader', 'lieusoft' ), __( 'Unlimited PDFs', 'lieusoft' ), __( 'Elementor widgets', 'lieusoft' ), __( 'Read & download counters', 'lieusoft' ) ),
-		'from'     => false,
-		'price'    => __( 'Free', 'lieusoft' ),
-		'note'     => __( 'Pro from $29 / year', 'lieusoft' ),
+		'from'     => true,
+		'price'    => '$29',
+		'note'     => __( '/ year · Lifetime $79', 'lieusoft' ),
 	),
 );
 $lieusoft_tick = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
@@ -85,7 +84,7 @@ $lieusoft_tick = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path
 				<div class="prods-card__top">
 					<span class="prods-card__icon"><?php echo lieusoft_icon( $card['icon'] ?? 'code' ); ?></span>
 					<?php if ( ! empty( $card['tag'] ) ) : ?><span class="prods-card__tag"><?php echo esc_html( $card['tag'] ); ?></span><?php endif; ?>
-					<?php if ( ! empty( $card['badge'] ) ) : ?><span class="prods-card__badge"><?php echo esc_html( $card['badge'] ); ?></span><?php endif; ?>
+					<span class="prods-card__badge"><?php esc_html_e( 'Pro', 'lieusoft' ); ?></span>
 				</div>
 				<div>
 					<h2 class="prods-card__title"><a href="<?php echo esc_url( $plugin['url'] ); ?>"><?php echo esc_html( $plugin['title'] ); ?></a></h2>

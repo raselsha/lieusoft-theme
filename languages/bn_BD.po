@@ -4159,8 +4159,6 @@ msgstr "টেইলার্স দোকানের জন্য"
 msgid "For anyone publishing PDFs"
 msgstr "যারা PDF প্রকাশ করেন তাদের জন্য"
 
-msgid "Free version"
-msgstr "ফ্রি ভার্সন"
 
 msgid "Full online booking flow"
 msgstr "পুরো অনলাইন বুকিং প্রক্রিয়া"
@@ -4201,8 +4199,6 @@ msgstr "/ বছর · Lifetime $79"
 msgid "one-time payment"
 msgstr "এককালীন পেমেন্ট"
 
-msgid "Pro from $29 / year"
-msgstr "Pro শুরু $29 / বছর"
 
 msgid "Two ways to get started"
 msgstr "শুরু করার দুটি উপায়"

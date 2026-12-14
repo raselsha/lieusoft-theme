@@ -4133,3 +4133,126 @@ msgstr "موقع أعمال ونظام إدارة"
 #, php-format
 msgid "Updated %s"
 msgstr "آخر تحديث: %s"
+
+msgid "Plugins that run real businesses on WordPress"
+msgstr "إضافات تُدير أعمالًا حقيقية على WordPress"
+
+msgid "Booking, clinic appointments, tailor orders and 3D flipbooks — built and supported by the Lieusoft team. Install them yourself, or let us set them up for you."
+msgstr "الحجوزات ومواعيد العيادات وطلبات الخياطة وكتب PDF ثلاثية الأبعاد — من تطوير فريق Lieusoft ودعمه. ثبّتها بنفسك، أو دعنا نُعدّها لك."
+
+msgid "Browse the plugins"
+msgstr "تصفّح الإضافات"
+
+msgid "Get it set up for you"
+msgstr "دعنا نُعدّها لك"
+
+msgid "Live demo for every plugin"
+msgstr "عرض مباشر لكل إضافة"
+
+msgid "Updates & support included"
+msgstr "التحديثات والدعم مشمولان"
+
+msgid "Works with any well-coded theme"
+msgstr "تعمل مع أي قالب مبرمج جيدًا"
+
+msgid "For any service business"
+msgstr "لأي نشاط خدمي"
+
+msgid "For clinics & hospitals"
+msgstr "للعيادات والمستشفيات"
+
+msgid "For tailor shops"
+msgstr "لمحلات الخياطة"
+
+msgid "For anyone publishing PDFs"
+msgstr "لكل من ينشر ملفات PDF"
+
+msgid "Free version"
+msgstr "نسخة مجانية"
+
+msgid "Full online booking flow"
+msgstr "مسار حجز كامل عبر الإنترنت"
+
+msgid "Built on WooCommerce"
+msgstr "مبنية على WooCommerce"
+
+msgid "Online booking"
+msgstr "الحجز عبر الإنترنت"
+
+msgid "Doctors & schedules"
+msgstr "الأطباء والجداول"
+
+msgid "Patient management"
+msgstr "إدارة المرضى"
+
+msgid "Orders & deliveries"
+msgstr "الطلبات والتسليم"
+
+msgid "Customer measurements"
+msgstr "مقاسات العملاء"
+
+msgid "Items & fabrics"
+msgstr "القطع والأقمشة"
+
+msgid "Payments & reports"
+msgstr "المدفوعات والتقارير"
+
+msgid "3D flipbook reader"
+msgstr "قارئ كتب ثلاثي الأبعاد"
+
+msgid "From %s"
+msgstr "ابتداءً من %s"
+
+msgid "/ year · Lifetime $79"
+msgstr "/ سنة · مدى الحياة $79"
+
+msgid "one-time payment"
+msgstr "دفعة واحدة"
+
+msgid "Pro from $29 / year"
+msgstr "Pro ابتداءً من $29 / سنة"
+
+msgid "Two ways to get started"
+msgstr "طريقتان للبدء"
+
+msgid "Every plugin works the same way. Pick the path that suits you."
+msgstr "كل الإضافات تعمل بالطريقة نفسها. اختر الطريق الذي يناسبك."
+
+msgid "Do it yourself"
+msgstr "بنفسك"
+
+msgid "Install it on your own site"
+msgstr "ثبّتها على موقعك"
+
+msgid "Test every feature before you pay."
+msgstr "جرّب كل ميزة قبل أن تدفع."
+
+msgid "Buy a license"
+msgstr "اشترِ ترخيصًا"
+
+msgid "Pick the license that fits your sites."
+msgstr "اختر الترخيص المناسب لمواقعك."
+
+msgid "Install and activate"
+msgstr "ثبّت وفعّل"
+
+msgid "Upload the plugin to WordPress and activate your license."
+msgstr "ارفع الإضافة إلى WordPress وفعّل ترخيصك."
+
+msgid "Done for you"
+msgstr "ننجزها لك"
+
+msgid "We set it up for you"
+msgstr "نُعدّها لك بالكامل"
+
+msgid "Install and configure on your site"
+msgstr "التثبيت والإعداد على موقعك"
+
+msgid "Style it to match your brand"
+msgstr "تصميم يناسب علامتك التجارية"
+
+msgid "Custom features built on request"
+msgstr "ميزات مخصّصة حسب الطلب"
+
+msgid "Ask for setup"
+msgstr "اطلب الإعداد"

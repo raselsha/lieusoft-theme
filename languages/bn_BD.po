@@ -4125,3 +4125,126 @@ msgstr "ব্যবসার ওয়েবসাইট ও ম্যানে
 #, php-format
 msgid "Updated %s"
 msgstr "হালনাগাদ: %s"
+
+msgid "Plugins that run real businesses on WordPress"
+msgstr "যে প্লাগইন দিয়ে WordPress-এ আসল ব্যবসা চলে"
+
+msgid "Booking, clinic appointments, tailor orders and 3D flipbooks — built and supported by the Lieusoft team. Install them yourself, or let us set them up for you."
+msgstr "বুকিং, ক্লিনিকের অ্যাপয়েন্টমেন্ট, টেইলারের অর্ডার আর 3D ফ্লিপবুক — Lieusoft টিমের তৈরি, আমরাই সাপোর্ট দিই। নিজে ইনস্টল করুন, অথবা আমাদের দিয়ে সেটআপ করিয়ে নিন।"
+
+msgid "Browse the plugins"
+msgstr "প্লাগইনগুলো দেখুন"
+
+msgid "Get it set up for you"
+msgstr "সেটআপ করিয়ে নিন"
+
+msgid "Live demo for every plugin"
+msgstr "প্রতিটি প্লাগইনের লাইভ ডেমো"
+
+msgid "Updates & support included"
+msgstr "আপডেট ও সাপোর্ট সহ"
+
+msgid "Works with any well-coded theme"
+msgstr "যেকোনো ভালোভাবে তৈরি থিমে চলে"
+
+msgid "For any service business"
+msgstr "যেকোনো সার্ভিস ব্যবসার জন্য"
+
+msgid "For clinics & hospitals"
+msgstr "ক্লিনিক ও হাসপাতালের জন্য"
+
+msgid "For tailor shops"
+msgstr "টেইলার্স দোকানের জন্য"
+
+msgid "For anyone publishing PDFs"
+msgstr "যারা PDF প্রকাশ করেন তাদের জন্য"
+
+msgid "Free version"
+msgstr "ফ্রি ভার্সন"
+
+msgid "Full online booking flow"
+msgstr "পুরো অনলাইন বুকিং প্রক্রিয়া"
+
+msgid "Built on WooCommerce"
+msgstr "WooCommerce-এর ওপর তৈরি"
+
+msgid "Online booking"
+msgstr "অনলাইন বুকিং"
+
+msgid "Doctors & schedules"
+msgstr "ডাক্তার ও শিডিউল"
+
+msgid "Patient management"
+msgstr "রোগী ব্যবস্থাপনা"
+
+msgid "Orders & deliveries"
+msgstr "অর্ডার ও ডেলিভারি"
+
+msgid "Customer measurements"
+msgstr "কাস্টমারের মাপ"
+
+msgid "Items & fabrics"
+msgstr "আইটেম ও কাপড়"
+
+msgid "Payments & reports"
+msgstr "পেমেন্ট ও রিপোর্ট"
+
+msgid "3D flipbook reader"
+msgstr "3D ফ্লিপবুক রিডার"
+
+msgid "From %s"
+msgstr "শুরু মাত্র %s"
+
+msgid "/ year · Lifetime $79"
+msgstr "/ বছর · Lifetime $79"
+
+msgid "one-time payment"
+msgstr "এককালীন পেমেন্ট"
+
+msgid "Pro from $29 / year"
+msgstr "Pro শুরু $29 / বছর"
+
+msgid "Two ways to get started"
+msgstr "শুরু করার দুটি উপায়"
+
+msgid "Every plugin works the same way. Pick the path that suits you."
+msgstr "সব প্লাগইন একইভাবে কাজ করে। আপনার জন্য যেটা সুবিধার, সেটা বেছে নিন।"
+
+msgid "Do it yourself"
+msgstr "নিজেই করুন"
+
+msgid "Install it on your own site"
+msgstr "নিজের সাইটে ইনস্টল করুন"
+
+msgid "Test every feature before you pay."
+msgstr "টাকা দেওয়ার আগে প্রতিটি ফিচার পরীক্ষা করে দেখুন।"
+
+msgid "Buy a license"
+msgstr "লাইসেন্স কিনুন"
+
+msgid "Pick the license that fits your sites."
+msgstr "আপনার সাইটের সংখ্যা অনুযায়ী লাইসেন্স বেছে নিন।"
+
+msgid "Install and activate"
+msgstr "ইনস্টল ও অ্যাক্টিভেট করুন"
+
+msgid "Upload the plugin to WordPress and activate your license."
+msgstr "প্লাগইনটি WordPress-এ আপলোড করে লাইসেন্স অ্যাক্টিভেট করুন।"
+
+msgid "Done for you"
+msgstr "আমরাই করে দিই"
+
+msgid "We set it up for you"
+msgstr "আমরা আপনার জন্য সেটআপ করে দিই"
+
+msgid "Install and configure on your site"
+msgstr "আপনার সাইটে ইনস্টল ও কনফিগার"
+
+msgid "Style it to match your brand"
+msgstr "আপনার ব্র্যান্ডের সাথে মিলিয়ে ডিজাইন"
+
+msgid "Custom features built on request"
+msgstr "চাহিদামতো কাস্টম ফিচার"
+
+msgid "Ask for setup"
+msgstr "সেটআপের জন্য যোগাযোগ করুন"

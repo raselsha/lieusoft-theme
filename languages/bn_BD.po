@@ -4196,9 +4196,6 @@ msgstr "শুরু মাত্র %s"
 msgid "/ year · Lifetime $79"
 msgstr "/ বছর · Lifetime $79"
 
-msgid "one-time payment"
-msgstr "এককালীন পেমেন্ট"
-
 
 msgid "Two ways to get started"
 msgstr "শুরু করার দুটি উপায়"
@@ -4244,3 +4241,15 @@ msgstr "চাহিদামতো কাস্টম ফিচার"
 
 msgid "Ask for setup"
 msgstr "সেটআপের জন্য যোগাযোগ করুন"
+
+msgid "/ year · Lifetime $159"
+msgstr "/ বছর · Lifetime $159"
+
+msgid "Secure card checkout with Stripe · License key emailed instantly"
+msgstr "Stripe দিয়ে কার্ডে নিরাপদ পেমেন্ট · লাইসেন্স কী সাথে সাথে ইমেইলে"
+
+msgid "Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From $59/year, free live demo."
+msgstr "ডাক্তার ও ক্লিনিকের অ্যাপয়েন্টমেন্ট বুকিং: ডাক্তারের শিডিউল, রোগী ব্যবস্থাপনা, নিরাপদ পেমেন্ট, ইমেইল ও SMS অ্যালার্ট আর রিপোর্ট। বছরে $59 থেকে, ফ্রি লাইভ ডেমো।"
+
+msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo."
+msgstr "WordPress এ টেইলর শপের অর্ডার, কাস্টমার, মাপ, পেমেন্ট ও ডেলিভারি সামলান, সাথে রিপোর্ট ও স্ট্যাটাস বোর্ড। বছরে $59 থেকে, ফ্রি লাইভ ডেমো।"

@@ -4204,9 +4204,6 @@ msgstr "ابتداءً من %s"
 msgid "/ year · Lifetime $79"
 msgstr "/ سنة · مدى الحياة $79"
 
-msgid "one-time payment"
-msgstr "دفعة واحدة"
-
 
 msgid "Two ways to get started"
 msgstr "طريقتان للبدء"
@@ -4252,3 +4249,15 @@ msgstr "ميزات مخصّصة حسب الطلب"
 
 msgid "Ask for setup"
 msgstr "اطلب الإعداد"
+
+msgid "/ year · Lifetime $159"
+msgstr "/ سنة · مدى الحياة $159"
+
+msgid "Secure card checkout with Stripe · License key emailed instantly"
+msgstr "دفع آمن بالبطاقة عبر Stripe · مفتاح الترخيص يصل بالبريد فورًا"
+
+msgid "Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From $59/year, free live demo."
+msgstr "حجز المواعيد للأطباء والعيادات: جداول الأطباء وإدارة المرضى ومدفوعات آمنة وتنبيهات البريد والرسائل القصيرة وتقارير. من 59$ سنويًا مع عرض تجريبي مجاني."
+
+msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo."
+msgstr "أدر طلبات محل الخياطة والعملاء والمقاسات والمدفوعات والتسليم في ووردبريس، مع تقارير ولوحة حالة. من 59$ سنويًا مع عرض تجريبي مجاني."

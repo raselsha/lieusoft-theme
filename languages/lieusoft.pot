@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T03:46:55+00:00\n"
+"POT-Creation-Date: 2026-12-14T04:26:13+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lieusoft\n"
@@ -148,8 +148,8 @@ msgid "Yes, we can migrate an existing website to a new solution or hosting with
 msgstr ""
 
 #: front-page.php:25
-#: template-product-doctor.php:80
-#: template-product-tailor.php:80
+#: template-product-doctor.php:69
+#: template-product-tailor.php:69
 msgid "Do you provide support?"
 msgstr ""
 
@@ -812,8 +812,8 @@ msgstr ""
 #: template-parts/solution-included.php:30
 #: template-parts/solution-pricing.php:33
 #: template-product-booking.php:174
-#: template-product-doctor.php:92
-#: template-product-tailor.php:92
+#: template-product-doctor.php:81
+#: template-product-tailor.php:81
 #: template-services.php:88
 msgid "Book Consultation"
 msgstr ""
@@ -935,6 +935,7 @@ msgstr ""
 
 #. Template Name of the theme
 #: inc/i18n-strings.php:13
+#: template-parts/plugin-plans.php:34
 #: template-pricing.php:44
 #: template-pricing.php:50
 #: template-product-booking.php:126
@@ -1103,7 +1104,7 @@ msgid "Doctor Appointment Booking Plugin for WordPress - Lieusoft"
 msgstr ""
 
 #: inc/seo.php:319
-msgid "Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From ৳4,999."
+msgid "Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From $59/year, free live demo."
 msgstr ""
 
 #: inc/seo.php:322
@@ -1111,7 +1112,7 @@ msgid "Tailor Order & Measurement Management Plugin - Lieusoft"
 msgstr ""
 
 #: inc/seo.php:323
-msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. One-time license from ৳4,999."
+msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo."
 msgstr ""
 
 #: inc/seo.php:326
@@ -2455,6 +2456,176 @@ msgstr ""
 msgid "Top Items"
 msgstr ""
 
+#: template-parts/plugin-plans.php:17
+msgid "Secure card checkout with Stripe · License key emailed instantly"
+msgstr ""
+
+#: template-parts/plugin-plans.php:23
+#: template-pricing.php:15
+#: template-product-booking.php:51
+msgid "Free demo"
+msgstr ""
+
+#: template-parts/plugin-plans.php:23
+#: template-product-booking.php:51
+msgid "Try every feature on our live demo site before you buy."
+msgstr ""
+
+#: template-parts/plugin-plans.php:23
+#: template-pricing.php:15
+#: template-product-booking.php:51
+msgid "/ try it"
+msgstr ""
+
+#: template-parts/plugin-plans.php:23
+#: template-pricing.php:15
+#: template-product-booking.php:51
+#: template-product-booking.php:119
+msgid "Open the live demo"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-pricing.php:16
+#: template-pricing.php:22
+#: template-product-booking.php:52
+#: template-product-pdf.php:69
+msgid "Pro Single"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-product-booking.php:52
+msgid "For one business website."
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-parts/plugin-plans.php:27
+#: template-parts/solutions-grid.php:32
+#: template-pricing.php:16
+#: template-pricing.php:18
+#: template-pricing.php:22
+#: template-pricing.php:24
+#: template-product-booking.php:52
+#: template-product-booking.php:54
+#: template-product-pdf.php:69
+#: template-product-pdf.php:71
+msgid "/ year"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-parts/plugin-plans.php:26
+#: template-product-booking.php:52
+#: template-product-booking.php:53
+#: template-product-pdf.php:69
+#: template-product-pdf.php:70
+msgid "1 domain"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-parts/plugin-plans.php:26
+#: template-parts/plugin-plans.php:27
+#: template-product-booking.php:52
+#: template-product-booking.php:53
+#: template-product-booking.php:54
+msgid "All features"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-parts/plugin-plans.php:27
+#: template-pricing.php:16
+#: template-pricing.php:18
+#: template-pricing.php:22
+#: template-pricing.php:24
+#: template-product-booking.php:52
+#: template-product-booking.php:54
+#: template-product-pdf.php:69
+#: template-product-pdf.php:71
+msgid "1 year of updates & support"
+msgstr ""
+
+#: template-parts/plugin-plans.php:25
+#: template-product-booking.php:52
+#: template-product-pdf.php:69
+msgid "Buy Pro Single"
+msgstr ""
+
+#: template-parts/plugin-plans.php:26
+#: template-pricing.php:17
+#: template-pricing.php:23
+#: template-product-booking.php:53
+#: template-product-pdf.php:70
+msgid "Lifetime"
+msgstr ""
+
+#: template-parts/plugin-plans.php:26
+#: template-product-booking.php:53
+#: template-product-pdf.php:70
+msgid "Pay once for one site and keep it for life."
+msgstr ""
+
+#: template-parts/plugin-plans.php:26
+#: template-parts/pricing-plugin-licenses.php:42
+#: template-pricing.php:17
+#: template-pricing.php:23
+#: template-product-booking.php:53
+#: template-product-pdf.php:70
+msgid "one time"
+msgstr ""
+
+#: template-parts/plugin-plans.php:26
+#: template-pricing.php:17
+#: template-pricing.php:23
+#: template-product-booking.php:53
+#: template-product-pdf.php:70
+msgid "Lifetime updates & support"
+msgstr ""
+
+#: template-parts/plugin-plans.php:26
+#: template-product-booking.php:53
+#: template-product-pdf.php:70
+msgid "Buy Lifetime"
+msgstr ""
+
+#: template-parts/plugin-plans.php:27
+#: template-pricing.php:18
+#: template-pricing.php:24
+#: template-product-booking.php:54
+#: template-product-pdf.php:71
+msgid "Pro 10"
+msgstr ""
+
+#: template-parts/plugin-plans.php:27
+#: template-product-booking.php:54
+msgid "For agencies and businesses with several sites."
+msgstr ""
+
+#: template-parts/plugin-plans.php:27
+#: template-product-booking.php:54
+#: template-product-pdf.php:71
+msgid "10 domains"
+msgstr ""
+
+#: template-parts/plugin-plans.php:27
+#: template-product-booking.php:54
+#: template-product-pdf.php:71
+msgid "Buy Pro 10"
+msgstr ""
+
+#: template-parts/plugin-plans.php:35
+#: template-product-booking.php:127
+msgid "Try it free. Pick the plan that fits your sites."
+msgstr ""
+
+#: template-parts/plugin-plans.php:36
+#: template-product-booking.php:128
+msgid "Every plan includes all features. Yearly plans renew each year, Lifetime is a single payment. Prices in USD."
+msgstr ""
+
+#: template-parts/plugin-plans.php:41
+#: template-product-booking.php:133
+#: template-product-pdf.php:216
+msgid "Best value"
+msgstr ""
+
 #: template-parts/plugins-grid.php:20
 msgid "Rated 5.0 out of 5 from 6 reviews"
 msgstr ""
@@ -2526,10 +2697,6 @@ msgid "Documentation"
 msgstr ""
 
 #: template-parts/pricing-compare.php:23
-#: template-product-doctor.php:60
-#: template-product-doctor.php:66
-#: template-product-tailor.php:60
-#: template-product-tailor.php:66
 msgid "Lifetime Updates"
 msgstr ""
 
@@ -2553,14 +2720,6 @@ msgstr ""
 msgid "Install on your own WordPress site. Yearly or lifetime licenses, with updates and support included."
 msgstr ""
 
-#: template-parts/pricing-plugin-licenses.php:42
-#: template-pricing.php:17
-#: template-pricing.php:23
-#: template-product-booking.php:53
-#: template-product-pdf.php:70
-msgid "one time"
-msgstr ""
-
 #: template-parts/pricing-plugin-licenses.php:55
 #: template-parts/pricing-plugins.php:27
 #: template-parts/product-hero.php:30
@@ -2574,8 +2733,6 @@ msgstr ""
 
 #: template-parts/pricing-plugins.php:16
 #: template-parts/product-pricing.php:9
-#: template-product-doctor.php:55
-#: template-product-tailor.php:55
 msgid "One time payment, lifetime updates and support."
 msgstr ""
 
@@ -2636,8 +2793,6 @@ msgid "Product Screenshot"
 msgstr ""
 
 #: template-parts/product-pricing.php:8
-#: template-product-doctor.php:54
-#: template-product-tailor.php:54
 msgid "Simple Pricing"
 msgstr ""
 
@@ -3872,36 +4027,8 @@ msgstr ""
 msgid "Starting from"
 msgstr ""
 
-#: template-parts/solutions-grid.php:32
-#: template-pricing.php:16
-#: template-pricing.php:18
-#: template-pricing.php:22
-#: template-pricing.php:24
-#: template-product-booking.php:52
-#: template-product-booking.php:54
-#: template-product-pdf.php:69
-#: template-product-pdf.php:71
-msgid "/ year"
-msgstr ""
-
 #: template-parts/solutions-grid.php:34
 msgid "Domain + hosting + ready solution"
-msgstr ""
-
-#: template-pricing.php:15
-#: template-product-booking.php:51
-msgid "Free demo"
-msgstr ""
-
-#: template-pricing.php:15
-#: template-product-booking.php:51
-msgid "/ try it"
-msgstr ""
-
-#: template-pricing.php:15
-#: template-product-booking.php:51
-#: template-product-booking.php:119
-msgid "Open the live demo"
 msgstr ""
 
 #: template-pricing.php:15
@@ -3911,14 +4038,9 @@ msgstr ""
 
 #: template-pricing.php:15
 #: template-product-booking.php:51
+#: template-product-doctor.php:56
+#: template-product-tailor.php:56
 msgid "No sign-up needed"
-msgstr ""
-
-#: template-pricing.php:16
-#: template-pricing.php:22
-#: template-product-booking.php:52
-#: template-product-pdf.php:69
-msgid "Pro Single"
 msgstr ""
 
 #: template-pricing.php:16
@@ -3926,38 +4048,6 @@ msgstr ""
 #: template-pricing.php:22
 #: template-pricing.php:23
 msgid "Use on 1 domain"
-msgstr ""
-
-#: template-pricing.php:16
-#: template-pricing.php:18
-#: template-pricing.php:22
-#: template-pricing.php:24
-#: template-product-booking.php:52
-#: template-product-booking.php:54
-#: template-product-pdf.php:69
-#: template-product-pdf.php:71
-msgid "1 year of updates & support"
-msgstr ""
-
-#: template-pricing.php:17
-#: template-pricing.php:23
-#: template-product-booking.php:53
-#: template-product-pdf.php:70
-msgid "Lifetime"
-msgstr ""
-
-#: template-pricing.php:17
-#: template-pricing.php:23
-#: template-product-booking.php:53
-#: template-product-pdf.php:70
-msgid "Lifetime updates & support"
-msgstr ""
-
-#: template-pricing.php:18
-#: template-pricing.php:24
-#: template-product-booking.php:54
-#: template-product-pdf.php:71
-msgid "Pro 10"
 msgstr ""
 
 #: template-pricing.php:18
@@ -3994,8 +4084,6 @@ msgid "Community support"
 msgstr ""
 
 #: template-pricing.php:27
-#: template-product-doctor.php:58
-#: template-product-tailor.php:58
 msgid "Regular License"
 msgstr ""
 
@@ -4013,8 +4101,6 @@ msgid "6 months support"
 msgstr ""
 
 #: template-pricing.php:28
-#: template-product-doctor.php:64
-#: template-product-tailor.php:64
 msgid "Extended License"
 msgstr ""
 
@@ -4304,10 +4390,6 @@ msgid "Bookings go through your WooCommerce cart and checkout, so every payment 
 msgstr ""
 
 #: template-product-booking.php:51
-msgid "Try every feature on our live demo site before you buy."
-msgstr ""
-
-#: template-product-booking.php:51
 #: template-products-index.php:18
 msgid "Branches, services & durations"
 msgstr ""
@@ -4315,52 +4397,6 @@ msgstr ""
 #: template-product-booking.php:51
 #: template-products-index.php:18
 msgid "Calendar & time slots"
-msgstr ""
-
-#: template-product-booking.php:52
-msgid "For one business website."
-msgstr ""
-
-#: template-product-booking.php:52
-#: template-product-booking.php:53
-#: template-product-pdf.php:69
-#: template-product-pdf.php:70
-msgid "1 domain"
-msgstr ""
-
-#: template-product-booking.php:52
-#: template-product-booking.php:53
-#: template-product-booking.php:54
-msgid "All features"
-msgstr ""
-
-#: template-product-booking.php:52
-#: template-product-pdf.php:69
-msgid "Buy Pro Single"
-msgstr ""
-
-#: template-product-booking.php:53
-#: template-product-pdf.php:70
-msgid "Pay once for one site and keep it for life."
-msgstr ""
-
-#: template-product-booking.php:53
-#: template-product-pdf.php:70
-msgid "Buy Lifetime"
-msgstr ""
-
-#: template-product-booking.php:54
-msgid "For agencies and businesses with several sites."
-msgstr ""
-
-#: template-product-booking.php:54
-#: template-product-pdf.php:71
-msgid "10 domains"
-msgstr ""
-
-#: template-product-booking.php:54
-#: template-product-pdf.php:71
-msgid "Buy Pro 10"
 msgstr ""
 
 #: template-product-booking.php:61
@@ -4449,19 +4485,6 @@ msgstr ""
 msgid "Add the booking popup to your header, hero or any page."
 msgstr ""
 
-#: template-product-booking.php:127
-msgid "Try it free. Pick the plan that fits your sites."
-msgstr ""
-
-#: template-product-booking.php:128
-msgid "Every plan includes all features. Yearly plans renew each year, Lifetime is a single payment. Prices in USD."
-msgstr ""
-
-#: template-product-booking.php:133
-#: template-product-pdf.php:216
-msgid "Best value"
-msgstr ""
-
 #: template-product-booking.php:150
 msgid "Secure card checkout with Stripe · License key emailed instantly · Requires WooCommerce"
 msgstr ""
@@ -4483,20 +4506,28 @@ msgid "Yes — the live demo has the full booking flow. Pick a branch, a service
 msgstr ""
 
 #: template-product-booking.php:159
+#: template-product-doctor.php:65
+#: template-product-tailor.php:65
 msgid "How do I get the plugin and my license key?"
 msgstr ""
 
 #: template-product-booking.php:159
+#: template-product-doctor.php:65
+#: template-product-tailor.php:65
 msgid "Right after payment you get an email with the download link and your license key. Both are also on the confirmation page and in your Lieusoft account."
 msgstr ""
 
 #: template-product-booking.php:160
+#: template-product-doctor.php:66
 #: template-product-pdf.php:246
+#: template-product-tailor.php:66
 msgid "What happens when a yearly plan ends?"
 msgstr ""
 
 #: template-product-booking.php:160
+#: template-product-doctor.php:66
 #: template-product-pdf.php:246
+#: template-product-tailor.php:66
 msgid "The plugin keeps working. Renew to keep getting updates and support."
 msgstr ""
 
@@ -4517,9 +4548,9 @@ msgid "Yes. Our ready-made Service Booking Solution includes the website, hostin
 msgstr ""
 
 #: template-product-booking.php:165
-#: template-product-doctor.php:83
+#: template-product-doctor.php:72
 #: template-product-pdf.php:251
-#: template-product-tailor.php:83
+#: template-product-tailor.php:72
 msgid "Need Help?"
 msgstr ""
 
@@ -4529,21 +4560,21 @@ msgid "If you have any questions, our support team is always here to help you."
 msgstr ""
 
 #: template-product-booking.php:167
-#: template-product-doctor.php:85
+#: template-product-doctor.php:74
 #: template-product-pdf.php:253
-#: template-product-tailor.php:85
+#: template-product-tailor.php:74
 msgid "Contact Support"
 msgstr ""
 
 #: template-product-booking.php:172
-#: template-product-doctor.php:90
-#: template-product-tailor.php:90
+#: template-product-doctor.php:79
+#: template-product-tailor.php:79
 msgid "Need a Complete Website?"
 msgstr ""
 
 #: template-product-booking.php:173
-#: template-product-doctor.php:91
-#: template-product-tailor.php:91
+#: template-product-doctor.php:80
+#: template-product-tailor.php:80
 msgid "We also build complete business solutions."
 msgstr ""
 
@@ -4621,61 +4652,56 @@ msgstr ""
 msgid "Appointment Calendar"
 msgstr ""
 
-#: template-product-doctor.php:60
-#: template-product-tailor.php:60
-msgid "Use on 1 Website"
+#: template-product-doctor.php:56
+#: template-products-index.php:27
+msgid "Online booking"
 msgstr ""
 
-#: template-product-doctor.php:60
-#: template-product-tailor.php:60
-msgid "6 Months Support"
+#: template-product-doctor.php:56
+#: template-products-index.php:27
+msgid "Doctors & schedules"
 msgstr ""
 
-#: template-product-doctor.php:66
-#: template-product-tailor.php:66
-msgid "Use on Unlimited Websites"
+#: template-product-doctor.php:56
+#: template-products-index.php:27
+msgid "Patient management"
 msgstr ""
 
-#: template-product-doctor.php:66
-#: template-product-tailor.php:66
-msgid "12 Months Support"
-msgstr ""
-
-#: template-product-doctor.php:77
-#: template-product-tailor.php:77
+#: template-product-doctor.php:64
+#: template-product-tailor.php:64
 msgid "Can I try before buying?"
 msgstr ""
 
-#: template-product-doctor.php:77
-#: template-product-tailor.php:77
+#: template-product-doctor.php:64
+#: template-product-tailor.php:64
 msgid "Yes, you can test the live demo before purchasing a license."
 msgstr ""
 
-#: template-product-doctor.php:78
-#: template-product-tailor.php:78
+#: template-product-doctor.php:67
+#: template-product-tailor.php:67
 msgid "Will it work with my theme?"
 msgstr ""
 
-#: template-product-doctor.php:78
-#: template-product-tailor.php:78
+#: template-product-doctor.php:67
+#: template-product-tailor.php:67
 msgid "Yes, it is built to work with any properly coded WordPress theme."
 msgstr ""
 
-#: template-product-doctor.php:79
+#: template-product-doctor.php:68
 msgid "Can I manage multiple doctors and departments?"
 msgstr ""
 
-#: template-product-doctor.php:79
+#: template-product-doctor.php:68
 msgid "Yes, you can add multiple doctors, assign them to departments, and manage each one's own schedule."
 msgstr ""
 
-#: template-product-doctor.php:80
-#: template-product-tailor.php:80
+#: template-product-doctor.php:69
+#: template-product-tailor.php:69
 msgid "Yes, every license includes dedicated support for the covered period."
 msgstr ""
 
-#: template-product-doctor.php:84
-#: template-product-tailor.php:84
+#: template-product-doctor.php:73
+#: template-product-tailor.php:73
 msgid "Our support team is always ready to help you with any questions."
 msgstr ""
 
@@ -5026,11 +5052,26 @@ msgstr ""
 msgid "Order Status Board"
 msgstr ""
 
-#: template-product-tailor.php:79
+#: template-product-tailor.php:56
+#: template-products-index.php:36
+msgid "Orders & deliveries"
+msgstr ""
+
+#: template-product-tailor.php:56
+#: template-products-index.php:36
+msgid "Customer measurements"
+msgstr ""
+
+#: template-product-tailor.php:56
+#: template-products-index.php:36
+msgid "Items & fabrics"
+msgstr ""
+
+#: template-product-tailor.php:68
 msgid "Can I track deliveries and payments?"
 msgstr ""
 
-#: template-product-tailor.php:79
+#: template-product-tailor.php:68
 msgid "Yes, every order tracks its delivery status and payment/due amount in one place."
 msgstr ""
 
@@ -5059,37 +5100,13 @@ msgstr ""
 msgid "For clinics & hospitals"
 msgstr ""
 
-#: template-products-index.php:27
-msgid "Online booking"
-msgstr ""
-
-#: template-products-index.php:27
-msgid "Doctors & schedules"
-msgstr ""
-
-#: template-products-index.php:27
-msgid "Patient management"
-msgstr ""
-
 #: template-products-index.php:30
 #: template-products-index.php:39
-msgid "one-time payment"
+msgid "/ year · Lifetime $159"
 msgstr ""
 
 #: template-products-index.php:35
 msgid "For tailor shops"
-msgstr ""
-
-#: template-products-index.php:36
-msgid "Orders & deliveries"
-msgstr ""
-
-#: template-products-index.php:36
-msgid "Customer measurements"
-msgstr ""
-
-#: template-products-index.php:36
-msgid "Items & fabrics"
 msgstr ""
 
 #: template-products-index.php:36

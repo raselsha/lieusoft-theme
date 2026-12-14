@@ -316,11 +316,11 @@ function lieusoft_seo_entries() {
 		),
 		'product-doctor'   => array(
 			__( 'Doctor Appointment Booking Plugin for WordPress - Lieusoft', 'lieusoft' ),
-			__( 'Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From ৳4,999.', 'lieusoft' ),
+			__( 'Appointment booking for doctors and clinics: doctor schedules, patient management, secure payments, email and SMS alerts and reports. From $59/year, free live demo.', 'lieusoft' ),
 		),
 		'product-tailor'   => array(
 			__( 'Tailor Order & Measurement Management Plugin - Lieusoft', 'lieusoft' ),
-			__( 'Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. One-time license from ৳4,999.', 'lieusoft' ),
+			__( 'Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo.', 'lieusoft' ),
 		),
 		'solution-doctor'  => array(
 			__( 'Clinic Website & Doctor Appointment System - Lieusoft', 'lieusoft' ),
@@ -481,8 +481,8 @@ function lieusoft_schema_page_nodes( $org ) {
 	$software = array(
 		'product-pdf'     => array( 'Flipbook PDF Viewer & Embedder', 'USD', array( 'Free' => '0', 'Pro Single' => '29', 'Lifetime' => '79', 'Pro 10' => '99' ) ),
 		'product-booking' => array( 'Service Booking Manager for WooCommerce', 'USD', array( 'Pro Single' => '29', 'Lifetime' => '79', 'Pro 10' => '99' ) ),
-		'product-doctor'  => array( 'Doctor Appointment', 'BDT', array( 'Regular License' => '4999', 'Extended License' => '8999' ) ),
-		'product-tailor'  => array( 'Tailor Order Management', 'BDT', array( 'Regular License' => '4999', 'Extended License' => '8999' ) ),
+		'product-doctor'  => array( 'Doctor Appointment', 'USD', array( 'Pro Single' => '59', 'Lifetime' => '159', 'Pro 10' => '199' ) ),
+		'product-tailor'  => array( 'Tailor Order Management', 'USD', array( 'Pro Single' => '59', 'Lifetime' => '159', 'Pro 10' => '199' ) ),
 	);
 	if ( isset( $software[ $key ] ) ) {
 		list( $name, $currency, $plans ) = $software[ $key ];
@@ -813,7 +813,7 @@ function lieusoft_redirect_edd_product_pages() {
 	if ( is_admin() || ! ( is_singular( 'download' ) || is_post_type_archive( 'download' ) ) ) {
 		return;
 	}
-	$pages  = array( 390 => '/pdf-embed-viewer/', 388 => '/service-booking-plugin/' ); // EDD download ID => designed product page.
+	$pages  = array( 390 => '/pdf-embed-viewer/', 388 => '/service-booking-plugin/', 387 => '/doctor-appointment-plugin/', 386 => '/tailor-order-management-plugin/' ); // EDD download ID => designed product page.
 	$target = is_singular( 'download' ) && isset( $pages[ get_queried_object_id() ] ) ? $pages[ get_queried_object_id() ] : '/products/';
 	wp_safe_redirect( home_url( $target ), 301 );
 	exit;

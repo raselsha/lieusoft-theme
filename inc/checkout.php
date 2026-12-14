@@ -61,7 +61,7 @@ add_filter( 'show_admin_bar', 'lieusoft_hide_toolbar_for_customers' );
  * state (lieusoft-licensing's [lsl_my_downloads]).
  */
 function lieusoft_license_renew_url( $url, $download_id ) {
-	$pages = array( 390 => '/pdf-embed-viewer/#pricing', 388 => '/service-booking-plugin/#pricing' );
+	$pages = array( 390 => '/pdf-embed-viewer/#pricing', 388 => '/service-booking-plugin/#pricing', 387 => '/doctor-appointment-plugin/#pricing', 386 => '/tailor-order-management-plugin/#pricing' );
 	return isset( $pages[ (int) $download_id ] ) ? home_url( $pages[ (int) $download_id ] ) : $url;
 }
 add_filter( 'lsl_renew_url', 'lieusoft_license_renew_url', 10, 2 );

@@ -50,24 +50,11 @@ get_template_part( 'template-parts/product', 'gallery', array(
 	),
 ) );
 
-get_template_part( 'template-parts/product', 'pricing', array(
-	'title' => __( 'Simple Pricing', 'lieusoft' ),
-	'desc'  => __( 'One time payment, lifetime updates and support.', 'lieusoft' ),
-	'licenses' => array(
-		array(
-			'name'     => __( 'Regular License', 'lieusoft' ),
-			'price'    => '4,999',
-			'features' => array( __( 'Use on 1 Website', 'lieusoft' ), __( 'Lifetime Updates', 'lieusoft' ), __( '6 Months Support', 'lieusoft' ) ),
-			'style'    => 'primary',
-		),
-		array(
-			'name'     => __( 'Extended License', 'lieusoft' ),
-			'price'    => '8,999',
-			'features' => array( __( 'Use on Unlimited Websites', 'lieusoft' ), __( 'Lifetime Updates', 'lieusoft' ), __( '12 Months Support', 'lieusoft' ) ),
-			'style'    => 'primary',
-			'featured' => true,
-		),
-	),
+get_template_part( 'template-parts/plugin', 'plans', array(
+	'download'   => 386,
+	'demo_url'   => 'https://tailor.lieusoft.com/',
+	'demo_items' => array( __( 'Orders & deliveries', 'lieusoft' ), __( 'Customer measurements', 'lieusoft' ), __( 'Items & fabrics', 'lieusoft' ), __( 'No sign-up needed', 'lieusoft' ) ),
+	'prices'     => array( 'single' => '59', 'lifetime' => '159', 'pro10' => '199' ),
 ) );
 
 get_template_part( 'template-parts/solution', 'projects' );
@@ -75,6 +62,8 @@ get_template_part( 'template-parts/solution', 'projects' );
 get_template_part( 'template-parts/solution', 'faq', array(
 	'faqs' => array(
 		array( 'q' => __( 'Can I try before buying?', 'lieusoft' ), 'a' => __( 'Yes, you can test the live demo before purchasing a license.', 'lieusoft' ) ),
+		array( 'q' => __( 'How do I get the plugin and my license key?', 'lieusoft' ), 'a' => __( 'Right after payment you get an email with the download link and your license key. Both are also on the confirmation page and in your Lieusoft account.', 'lieusoft' ) ),
+		array( 'q' => __( 'What happens when a yearly plan ends?', 'lieusoft' ), 'a' => __( 'The plugin keeps working. Renew to keep getting updates and support.', 'lieusoft' ) ),
 		array( 'q' => __( 'Will it work with my theme?', 'lieusoft' ), 'a' => __( 'Yes, it is built to work with any properly coded WordPress theme.', 'lieusoft' ) ),
 		array( 'q' => __( 'Can I track deliveries and payments?', 'lieusoft' ), 'a' => __( 'Yes, every order tracks its delivery status and payment/due amount in one place.', 'lieusoft' ) ),
 		array( 'q' => __( 'Do you provide support?', 'lieusoft' ), 'a' => __( 'Yes, every license includes dedicated support for the covered period.', 'lieusoft' ) ),

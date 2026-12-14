@@ -20,6 +20,8 @@ function lieusoft_ga4_product_pages() {
 	return array(
 		'template-product-pdf.php'     => 390,
 		'template-product-booking.php' => 388,
+		'template-product-doctor.php'  => 387,
+		'template-product-tailor.php'  => 386,
 	);
 }
 

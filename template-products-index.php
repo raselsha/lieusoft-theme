@@ -27,7 +27,7 @@ $lieusoft_cards = array(
 		'features' => array( __( 'Online booking', 'lieusoft' ), __( 'Doctors & schedules', 'lieusoft' ), __( 'Patient management', 'lieusoft' ), __( 'Notifications', 'lieusoft' ) ),
 		'from'     => true,
 		'price'    => '$59',
-		'note'     => __( 'one-time payment', 'lieusoft' ),
+		'note'     => __( '/ year · Lifetime $159', 'lieusoft' ),
 	),
 	array(
 		'icon'     => 'scissors',
@@ -36,7 +36,7 @@ $lieusoft_cards = array(
 		'features' => array( __( 'Orders & deliveries', 'lieusoft' ), __( 'Customer measurements', 'lieusoft' ), __( 'Items & fabrics', 'lieusoft' ), __( 'Payments & reports', 'lieusoft' ) ),
 		'from'     => true,
 		'price'    => '$59',
-		'note'     => __( 'one-time payment', 'lieusoft' ),
+		'note'     => __( '/ year · Lifetime $159', 'lieusoft' ),
 	),
 	array(
 		'icon'     => 'book-open',

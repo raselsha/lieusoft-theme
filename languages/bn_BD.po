@@ -4253,3 +4253,12 @@ msgstr "ডাক্তার ও ক্লিনিকের অ্যাপয
 
 msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo."
 msgstr "WordPress এ টেইলর শপের অর্ডার, কাস্টমার, মাপ, পেমেন্ট ও ডেলিভারি সামলান, সাথে রিপোর্ট ও স্ট্যাটাস বোর্ড। বছরে $59 থেকে, ফ্রি লাইভ ডেমো।"
+
+msgid "Watch the 38-second tour"
+msgstr "৩৮ সেকেন্ডের ভিডিও দেখুন"
+
+msgid "Flipbook PDF Viewer Pro video tour"
+msgstr "Flipbook PDF Viewer Pro ভিডিও পরিচিতি"
+
+msgid "Annual report PDF shown as a 3D flipbook on a WordPress page"
+msgstr "WordPress পেজে 3D ফ্লিপবুক হিসেবে দেখানো একটি বার্ষিক রিপোর্ট PDF"

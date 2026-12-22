@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-14T04:26:13+00:00\n"
+"POT-Creation-Date: 2026-12-16T05:05:33+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lieusoft\n"
@@ -939,7 +939,7 @@ msgstr ""
 #: template-pricing.php:44
 #: template-pricing.php:50
 #: template-product-booking.php:126
-#: template-product-pdf.php:203
+#: template-product-pdf.php:187
 msgid "Pricing"
 msgstr ""
 
@@ -1177,7 +1177,7 @@ msgstr ""
 msgid "%s Guides - Lieusoft Blog"
 msgstr ""
 
-#: inc/seo.php:542
+#: inc/seo.php:558
 msgid "Business website and management system"
 msgstr ""
 
@@ -2622,7 +2622,7 @@ msgstr ""
 
 #: template-parts/plugin-plans.php:41
 #: template-product-booking.php:133
-#: template-product-pdf.php:216
+#: template-product-pdf.php:200
 msgid "Best value"
 msgstr ""
 
@@ -2680,7 +2680,7 @@ msgstr ""
 #: template-parts/pricing-compare.php:14
 #: template-parts/section-case-study.php:23
 #: template-parts/section-success-stories.php:12
-#: template-product-pdf.php:167
+#: template-product-pdf.php:151
 msgid "Support"
 msgstr ""
 
@@ -4057,7 +4057,7 @@ msgstr ""
 
 #: template-pricing.php:21
 #: template-product-pdf.php:68
-#: template-product-pdf.php:154
+#: template-product-pdf.php:138
 msgid "Free"
 msgstr ""
 
@@ -4519,14 +4519,14 @@ msgstr ""
 
 #: template-product-booking.php:160
 #: template-product-doctor.php:66
-#: template-product-pdf.php:246
+#: template-product-pdf.php:230
 #: template-product-tailor.php:66
 msgid "What happens when a yearly plan ends?"
 msgstr ""
 
 #: template-product-booking.php:160
 #: template-product-doctor.php:66
-#: template-product-pdf.php:246
+#: template-product-pdf.php:230
 #: template-product-tailor.php:66
 msgid "The plugin keeps working. Renew to keep getting updates and support."
 msgstr ""
@@ -4549,19 +4549,19 @@ msgstr ""
 
 #: template-product-booking.php:165
 #: template-product-doctor.php:72
-#: template-product-pdf.php:251
+#: template-product-pdf.php:235
 #: template-product-tailor.php:72
 msgid "Need Help?"
 msgstr ""
 
 #: template-product-booking.php:166
-#: template-product-pdf.php:252
+#: template-product-pdf.php:236
 msgid "If you have any questions, our support team is always here to help you."
 msgstr ""
 
 #: template-product-booking.php:167
 #: template-product-doctor.php:74
-#: template-product-pdf.php:253
+#: template-product-pdf.php:237
 #: template-product-tailor.php:74
 msgid "Contact Support"
 msgstr ""
@@ -4867,132 +4867,144 @@ msgstr ""
 msgid "5.0 on WordPress.org · used on 300+ sites"
 msgstr ""
 
-#: template-product-pdf.php:127
+#: template-product-pdf.php:97
+msgid "Flipbook PDF Viewer Pro video tour"
+msgstr ""
+
+#: template-product-pdf.php:99
+msgid "Annual report PDF shown as a 3D flipbook on a WordPress page"
+msgstr ""
+
+#: template-product-pdf.php:101
+msgid "Watch the 38-second tour"
+msgstr ""
+
+#: template-product-pdf.php:111
 msgid "What Pro adds"
 msgstr ""
 
-#: template-product-pdf.php:128
+#: template-product-pdf.php:112
 msgid "Everything in Free, plus a premium reader"
 msgstr ""
 
-#: template-product-pdf.php:129
+#: template-product-pdf.php:113
 msgid "Pro installs alongside the free plugin and switches on these extras — nothing to migrate."
 msgstr ""
 
-#: template-product-pdf.php:146
+#: template-product-pdf.php:130
 msgid "Free vs Pro"
 msgstr ""
 
-#: template-product-pdf.php:147
+#: template-product-pdf.php:131
 msgid "Keep everything you have. Add protection and polish."
 msgstr ""
 
-#: template-product-pdf.php:153
+#: template-product-pdf.php:137
 msgid "Feature"
 msgstr ""
 
-#: template-product-pdf.php:155
+#: template-product-pdf.php:139
 #: template-products-index.php:87
 msgid "Pro"
 msgstr ""
 
-#: template-product-pdf.php:162
+#: template-product-pdf.php:146
 msgid "Not included"
 msgstr ""
 
-#: template-product-pdf.php:168
+#: template-product-pdf.php:152
 msgid "Community forum"
 msgstr ""
 
-#: template-product-pdf.php:169
+#: template-product-pdf.php:153
 msgid "Direct from the developer"
 msgstr ""
 
-#: template-product-pdf.php:180
+#: template-product-pdf.php:164
 msgid "Reviews"
 msgstr ""
 
-#: template-product-pdf.php:181
+#: template-product-pdf.php:165
 msgid "Rated 5 stars by WordPress users"
 msgstr ""
 
-#: template-product-pdf.php:182
+#: template-product-pdf.php:166
 msgid "Every review of the plugin on WordPress.org gives it five stars."
 msgstr ""
 
-#: template-product-pdf.php:187
+#: template-product-pdf.php:171
 msgid "5 out of 5 stars"
 msgstr ""
 
-#: template-product-pdf.php:196
+#: template-product-pdf.php:180
 msgid "Read all reviews on WordPress.org"
 msgstr ""
 
-#: template-product-pdf.php:204
+#: template-product-pdf.php:188
 msgid "Start free. Go Pro when you want more."
 msgstr ""
 
-#: template-product-pdf.php:205
+#: template-product-pdf.php:189
 msgid "The free plugin is yours forever. Yearly Pro plans renew each year, Lifetime is a single payment. Prices in USD."
 msgstr ""
 
-#: template-product-pdf.php:209
+#: template-product-pdf.php:193
 msgid "30% off for Flipbook PDF Viewer users"
 msgstr ""
 
-#: template-product-pdf.php:210
+#: template-product-pdf.php:194
 msgid "Your code FLIPBOOK30 is applied at checkout — pick a plan below."
 msgstr ""
 
-#: template-product-pdf.php:232
+#: template-product-pdf.php:216
 msgid "14-day money-back guarantee"
 msgstr ""
 
-#: template-product-pdf.php:233
+#: template-product-pdf.php:217
 msgid "If Pro isn’t right for you, email info@lieusoft.com within 14 days of your purchase for a full refund. No questions asked."
 msgstr ""
 
-#: template-product-pdf.php:236
+#: template-product-pdf.php:220
 msgid "Secure card checkout with Stripe · License key emailed instantly · Requires the free Flipbook PDF Viewer plugin"
 msgstr ""
 
-#: template-product-pdf.php:243
+#: template-product-pdf.php:227
 msgid "Is there a money-back guarantee?"
 msgstr ""
 
-#: template-product-pdf.php:243
+#: template-product-pdf.php:227
 msgid "Yes. If Pro isn’t right for you, email info@lieusoft.com within 14 days of your purchase and we’ll refund you in full."
 msgstr ""
 
-#: template-product-pdf.php:244
+#: template-product-pdf.php:228
 msgid "Do I need the free plugin?"
 msgstr ""
 
-#: template-product-pdf.php:244
+#: template-product-pdf.php:228
 msgid "Yes. Pro is an add-on to the free Flipbook PDF Viewer & Embedder from WordPress.org — install both."
 msgstr ""
 
-#: template-product-pdf.php:245
+#: template-product-pdf.php:229
 msgid "How do I get my license key?"
 msgstr ""
 
-#: template-product-pdf.php:245
+#: template-product-pdf.php:229
 msgid "It is emailed right after payment and shown on the receipt page. Paste it on the plugin’s License screen and click Activate."
 msgstr ""
 
-#: template-product-pdf.php:247
+#: template-product-pdf.php:231
 msgid "Can I move my license to another site?"
 msgstr ""
 
-#: template-product-pdf.php:247
+#: template-product-pdf.php:231
 msgid "Yes — deactivate it on the old site to free the slot, then activate it on the new one."
 msgstr ""
 
-#: template-product-pdf.php:248
+#: template-product-pdf.php:232
 msgid "Will this plugin work with my theme?"
 msgstr ""
 
-#: template-product-pdf.php:248
+#: template-product-pdf.php:232
 msgid "Yes, it is built to work with any properly coded WordPress theme, including page builders like Elementor."
 msgstr ""
 

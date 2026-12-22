@@ -581,3 +581,37 @@
 		} );
 	} );
 } )();
+
+/*
+ * Hero video (PDF product page): the page ships only a poster and a link to
+ * YouTube. A click swaps in the privacy-enhanced player and starts it, so
+ * YouTube's scripts load only for visitors who actually watch.
+ */
+( function () {
+	'use strict';
+
+	document.querySelectorAll( '.fbp-video[data-youtube]' ).forEach( function ( box ) {
+		var link = box.querySelector( '.fbp-video__play' );
+		if ( ! link ) {
+			return;
+		}
+		link.addEventListener( 'click', function ( event ) {
+			if ( event.metaKey || event.ctrlKey || event.shiftKey || event.altKey ) {
+				return;
+			}
+			event.preventDefault();
+			var id = box.getAttribute( 'data-youtube' );
+			var frame = document.createElement( 'iframe' );
+			frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent( id ) + '?autoplay=1&rel=0&playsinline=1';
+			frame.title = box.getAttribute( 'data-title' ) || 'Video';
+			frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+			frame.allowFullscreen = true;
+			frame.referrerPolicy = 'strict-origin-when-cross-origin';
+			box.replaceChild( frame, link );
+			frame.focus();
+			if ( typeof window.gtag === 'function' ) {
+				window.gtag( 'event', 'video_start', { video_provider: 'youtube', video_url: 'https://www.youtube.com/watch?v=' + id, video_title: frame.title } );
+			}
+		} );
+	} );
+} )();

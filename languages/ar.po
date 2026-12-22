@@ -4261,3 +4261,12 @@ msgstr "حجز المواعيد للأطباء والعيادات: جداول ا
 
 msgid "Manage tailor shop orders, customers, measurements, payments and deliveries in WordPress, with reports and a status board. From $59/year, free live demo."
 msgstr "أدر طلبات محل الخياطة والعملاء والمقاسات والمدفوعات والتسليم في ووردبريس، مع تقارير ولوحة حالة. من 59$ سنويًا مع عرض تجريبي مجاني."
+
+msgid "Watch the 38-second tour"
+msgstr "شاهد جولة مدتها 38 ثانية"
+
+msgid "Flipbook PDF Viewer Pro video tour"
+msgstr "جولة فيديو في Flipbook PDF Viewer Pro"
+
+msgid "Annual report PDF shown as a 3D flipbook on a WordPress page"
+msgstr "تقرير سنوي بصيغة PDF معروض ككتاب ثلاثي الأبعاد على صفحة ووردبريس"

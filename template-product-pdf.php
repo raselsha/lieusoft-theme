@@ -48,11 +48,11 @@ $fbp_compare = array(
 	array( __( 'Grid, list, e-book and newsletter layouts', 'lieusoft' ), true ),
 	array( __( 'Elementor widgets and shortcodes', 'lieusoft' ), true ),
 	array( __( 'View and download counters', 'lieusoft' ), true ),
+	array( __( 'Right-to-left page turning', 'lieusoft' ), true ),
 	array( __( 'Lockdown: no download, file link or print', 'lieusoft' ), false ),
 	array( __( 'Hidden file URL (protected streaming)', 'lieusoft' ), false ),
 	array( __( 'Studio Light toolbar with thumbnails, contents and search', 'lieusoft' ), false ),
 	array( __( 'Brand colours, page-flip sound, autoplay and zoom limits', 'lieusoft' ), false ),
-	array( __( 'Right-to-left page turning', 'lieusoft' ), false ),
 	array( __( 'Single-page view on phones', 'lieusoft' ), false ),
 	array( __( 'Show or hide each toolbar button', 'lieusoft' ), false ),
 );
@@ -72,7 +72,7 @@ $fbp_plans = array(
 );
 ?>
 
-<section class="fbp-hero">
+<section class="fbp-hero fbp-hero--video">
 	<div class="container fbp-hero__inner">
 		<div class="fbp-hero__copy">
 			<span class="fbp-pill"><?php esc_html_e( 'WordPress plugin · Pro add-on', 'lieusoft' ); ?></span>
@@ -92,30 +92,14 @@ $fbp_plans = array(
 				<span><?php esc_html_e( '5.0 on WordPress.org · used on 300+ sites', 'lieusoft' ); ?></span>
 			</a>
 		</div>
-		<div class="fbp-hero__visual" aria-hidden="true">
-			<div class="fbp-window">
-				<div class="fbp-window__bar"><i></i><i></i><i></i><span>yoursite.com/annual-report</span></div>
-				<div class="fbp-window__stage">
-					<div class="fbp-book">
-						<div class="fbp-book__page">
-							<span class="fbp-book__kicker">ANNUAL REPORT</span>
-							<span class="fbp-book__title">A year in review</span>
-							<span class="fbp-book__img"></span>
-							<span class="fbp-line" style="width:90%"></span><span class="fbp-line" style="width:75%"></span><span class="fbp-line" style="width:85%"></span>
-						</div>
-						<div class="fbp-book__page">
-							<span class="fbp-book__sub">Highlights</span>
-							<span class="fbp-line" style="width:92%"></span><span class="fbp-line" style="width:70%"></span>
-							<span class="fbp-bars"><span style="height:40%"></span><span style="height:65%"></span><span style="height:50%"></span><span class="is-hi" style="height:90%"></span></span>
-							<span class="fbp-line" style="width:80%"></span>
-						</div>
-					</div>
-				</div>
-				<div class="fbp-window__tools">
-					<span><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-					<b>Page 4 / 64</b>
-					<span><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></span>
-				</div>
+		<div class="fbp-hero__visual">
+			<?php $fbp_video_img = esc_url( get_theme_file_uri( '/assets/images/flipbook-pro-video' ) ); ?>
+			<div class="fbp-video" data-youtube="H6gFPf9xFUQ" data-title="<?php esc_attr_e( 'Flipbook PDF Viewer Pro video tour', 'lieusoft' ); ?>">
+				<a class="fbp-video__play" href="https://www.youtube.com/watch?v=H6gFPf9xFUQ" target="_blank" rel="noopener">
+					<img src="<?php echo $fbp_video_img; // phpcs:ignore WordPress.Security.EscapeOutput ?>.jpg" srcset="<?php echo $fbp_video_img; // phpcs:ignore WordPress.Security.EscapeOutput ?>-720.jpg 720w, <?php echo $fbp_video_img; // phpcs:ignore WordPress.Security.EscapeOutput ?>.jpg 1200w" sizes="(max-width: 960px) 92vw, 600px" width="1200" height="675" alt="<?php esc_attr_e( 'Annual report PDF shown as a 3D flipbook on a WordPress page', 'lieusoft' ); ?>" fetchpriority="high" decoding="async">
+					<span class="fbp-video__btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></span>
+					<span class="fbp-video__label"><?php esc_html_e( 'Watch the 38-second tour', 'lieusoft' ); ?></span>
+				</a>
 			</div>
 		</div>
 	</div>

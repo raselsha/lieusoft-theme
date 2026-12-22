@@ -348,6 +348,7 @@ function lieusoft_icon( $name, $class = '' ) {
 		'facebook'      => '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M14 8.5h-1.5c-.6 0-1 .4-1 1V11h2.4l-.3 2.5H11.5V21h-2.5v-7.5H7V11h2V9c0-1.9 1.3-3 3.2-3H14v2.5Z" fill="currentColor" stroke="none"/>',
 		'linkedin'      => '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 10v7M7 7v.01M11 17v-4.5c0-1.4 1-2.5 2.3-2.5s2.2 1 2.2 2.5V17" />',
 		'youtube'       => '<rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10.5 9.5 5 2.5-5 2.5v-5Z" fill="currentColor" stroke="none"/>',
+		'gravatar'      => '<path d="M12 11V3a9 9 0 1 1-6.36 2.64"/>',
 		'globe'         => '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9Z"/>',
 		'star'          => '<path d="m12 3 2.6 5.6 6.1.6-4.6 4.1 1.3 6-5.4-3.1L6.6 19.3l1.3-6-4.6-4.1 6.1-.6L12 3Z" fill="currentColor" stroke="none"/>',
 		'menu'          => '<path d="M4 7h16M4 12h16M4 17h16"/>',

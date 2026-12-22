@@ -55,7 +55,11 @@ function lieusoft_schema_organization() {
 			'@type' => 'ImageObject',
 			'url'   => get_theme_file_uri( '/assets/images/logo.png' ),
 		),
-		'sameAs' => array( 'https://www.facebook.com/Lieusoft' ),
+		'sameAs' => array(
+			'https://www.facebook.com/Lieusoft',
+			'https://www.youtube.com/@LieuSoftVideo',
+			'https://gravatar.com/gracefullyd0c40aebff',
+		),
 	);
 }
 
@@ -508,6 +512,22 @@ function lieusoft_schema_page_nodes( $org ) {
 			'inLanguage'          => $lang,
 			'publisher'           => array( '@id' => $org['@id'] ),
 			'offers'              => $offers,
+		);
+	}
+
+	// The YouTube tour in the PDF page hero (template-product-pdf.php).
+	if ( 'product-pdf' === $key ) {
+		$nodes[] = array(
+			'@type'        => 'VideoObject',
+			'@id'          => $url . '#video',
+			'name'         => 'Flipbook PDF Viewer Pro: Turn PDFs into 3D Flipbooks in WordPress',
+			'description'  => 'Turn any PDF into a realistic 3D flipbook on your WordPress site with one shortcode or an Elementor widget. Pro adds a premium toolbar with thumbnails, contents and search, brand colors, protected PDF links and download control.',
+			'thumbnailUrl' => array( get_theme_file_uri( '/assets/images/flipbook-pro-video.jpg' ), 'https://i.ytimg.com/vi/H6gFPf9xFUQ/hqdefault.jpg' ),
+			'uploadDate'   => '2026-12-15T21:01:55-08:00',
+			'duration'     => 'PT38S',
+			'embedUrl'     => 'https://www.youtube.com/embed/H6gFPf9xFUQ',
+			'inLanguage'   => 'en',
+			'publisher'    => array( '@id' => $org['@id'] ),
 		);
 	}
 

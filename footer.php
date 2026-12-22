@@ -13,7 +13,8 @@
 				<div class="social-icons">
 					<a href="https://facebook.com/lieusoft" target="_blank" rel="noopener" aria-label="Facebook"><?php echo lieusoft_icon( 'facebook' ); ?></a>
 					<a href="#" aria-label="LinkedIn"><?php echo lieusoft_icon( 'linkedin' ); ?></a>
-					<a href="#" aria-label="YouTube"><?php echo lieusoft_icon( 'youtube' ); ?></a>
+					<a href="https://www.youtube.com/@LieuSoftVideo" target="_blank" rel="noopener" aria-label="YouTube"><?php echo lieusoft_icon( 'youtube' ); ?></a>
+					<a href="https://gravatar.com/gracefullyd0c40aebff" target="_blank" rel="me noopener" aria-label="Gravatar"><?php echo lieusoft_icon( 'gravatar' ); ?></a>
 				</div>
 			</div>
 

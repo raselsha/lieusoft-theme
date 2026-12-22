@@ -6007,6 +6007,29 @@ body.lightbox-open { overflow: hidden; }
 .fbp-window__tools span { display: flex; gap: 14px; }
 .fbp-window__tools svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
 
+/* Hero video: a poster with a play button; theme.js swaps in the YouTube player on click. */
+.fbp-video { position: relative; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #0E0C1A; border: 1px solid #E1E5F0; box-shadow: 0 24px 60px rgba(14, 12, 26, 0.14); }
+.fbp-video__play { position: absolute; inset: 0; display: block; color: #fff; text-decoration: none; }
+.fbp-video__play img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.fbp-video__play::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(14, 12, 26, 0.5), rgba(14, 12, 26, 0) 42%); }
+.fbp-video__btn { position: absolute; left: 50%; top: 50%; z-index: 1; width: 80px; height: 80px; margin: -40px 0 0 -40px; border-radius: 50%; background: var(--color-primary); box-shadow: 0 12px 30px rgba(36, 84, 245, 0.45), 0 0 0 10px rgba(255, 255, 255, 0.4); display: flex; align-items: center; justify-content: center; transition: transform 0.2s ease; }
+.fbp-video__btn svg { width: 32px; height: 32px; fill: #fff; margin-left: 4px; }
+.fbp-video__label { position: absolute; inset-inline-start: 16px; bottom: 14px; z-index: 1; padding: 7px 14px; border-radius: 999px; background: rgba(14, 12, 26, 0.78); font-size: 0.875rem; font-weight: 600; line-height: 1.3; color: #fff; }
+.fbp-video__play:hover .fbp-video__btn,
+.fbp-video__play:focus-visible .fbp-video__btn { transform: scale(1.08); }
+.fbp-video__play:focus-visible { outline: 3px solid var(--color-primary); outline-offset: -3px; }
+.fbp-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (prefers-reduced-motion: reduce) { .fbp-video__btn { transition: none; } }
+
+/* PDF page hero: copy and video share the site container, the video gets
+   the wider column. */
+.fbp-hero--video { padding: 0; } /* the generic `section` rule adds 96px on top of the inner padding */
+.fbp-hero--video .fbp-hero__inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; padding-top: 64px; padding-bottom: 72px; }
+.fbp-hero--video h1 { text-wrap: balance; }
+@media (max-width: 960px) {
+	.fbp-hero--video .fbp-hero__inner { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-top: 40px; padding-bottom: 48px; }
+}
+
 .fbp-section { padding: 88px 0; }
 .fbp-section--tint { background: #F6F7FB; }
 .fbp-head { max-width: 680px; margin: 0 auto 48px; text-align: center; display: flex; flex-direction: column; gap: 14px; }

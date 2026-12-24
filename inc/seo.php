@@ -58,7 +58,6 @@ function lieusoft_schema_organization() {
 		'sameAs' => array(
 			'https://www.facebook.com/Lieusoft',
 			'https://www.youtube.com/@LieuSoftVideo',
-			'https://gravatar.com/gracefullyd0c40aebff',
 		),
 	);
 }
